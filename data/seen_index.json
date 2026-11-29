@@ -1,129 +1,4 @@
 {
-  "u:https://doi.org/10.48550/arxiv.2608.27033": {
-    "title": "Riemann-1.0: An Embodied World Action Model for Physical AI",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.48550/arxiv.2608.27033"
-  },
-  "u:https://doi.org/10.1186/s40163-026-00296-8": {
-    "title": "Social robots and future crime: a scoping literature review",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.1186/s40163-026-00296-8"
-  },
-  "u:https://doi.org/10.48550/arxiv.2608.27406": {
-    "title": "CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.48550/arxiv.2608.27406"
-  },
-  "u:https://doi.org/10.48550/arxiv.2608.27345": {
-    "title": "PAWBench: How Far Are We from Probabilistically Aligned World Modeling?",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.48550/arxiv.2608.27345"
-  },
-  "u:https://doi.org/10.48550/arxiv.2608.26948": {
-    "title": "KISS-GS: 3D Gaussian Splatting Compression Kept Simple",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.48550/arxiv.2608.26948"
-  },
-  "u:https://doi.org/10.5281/zenodo.18764561": {
-    "title": "Execution-Time Authorization for AI Agents: A Formal Framework for Deterministic Governance Boundaries",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.5281/zenodo.18764561"
-  },
-  "u:https://doi.org/10.48550/arxiv.2608.26546": {
-    "title": "DuMateBench: Evaluating Autonomous Agents in Complex Real-World Workflows",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.48550/arxiv.2608.26546"
-  },
-  "u:https://doi.org/10.48550/arxiv.2608.27348": {
-    "title": "INTENT-AS-A-TOOL Makes it Easy to Track Agentic Misalignment",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.48550/arxiv.2608.27348"
-  },
-  "u:https://doi.org/10.48550/arxiv.2608.26882": {
-    "title": "PLCBench: Can Autonomous LLM Agents Turn PLC Access into Sustained Physical Impact?",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.48550/arxiv.2608.26882"
-  },
-  "u:https://doi.org/10.21105/joss.10314": {
-    "title": "Inference Perf: A Benchmarking Tool for GenAI Inference",
-    "first_seen": "2026-08-30",
-    "url": "https://doi.org/10.21105/joss.10314"
-  },
-  "u:https://github.com/THU-MAIC/OpenMAIC": {
-    "title": "THU-MAIC/OpenMAIC",
-    "first_seen": "2026-08-30",
-    "url": "https://github.com/THU-MAIC/OpenMAIC"
-  },
-  "u:https://github.com/every-app/open-seo": {
-    "title": "every-app/open-seo",
-    "first_seen": "2026-08-30",
-    "url": "https://github.com/every-app/open-seo"
-  },
-  "u:https://github.com/Osmantic/ODS": {
-    "title": "Osmantic/ODS",
-    "first_seen": "2026-08-30",
-    "url": "https://github.com/Osmantic/ODS"
-  },
-  "u:https://github.com/addyosmani/agent-skills": {
-    "title": "addyosmani/agent-skills",
-    "first_seen": "2026-08-30",
-    "url": "https://github.com/addyosmani/agent-skills"
-  },
-  "u:https://github.com/workweave/router": {
-    "title": "workweave/router",
-    "first_seen": "2026-08-30",
-    "url": "https://github.com/workweave/router"
-  },
-  "u:https://simonwillison.net/2026/Aug/29/hy4": {
-    "title": "Introducing Hy4 Preview",
-    "first_seen": "2026-08-30",
-    "url": "https://simonwillison.net/2026/Aug/29/hy4/"
-  },
-  "u:https://www.cnbc.com/2026/08/29/openai-cursor-spacex-model-access.html": {
-    "title": "OpenAI to end model access to Cursor after acquisition by ...",
-    "first_seen": "2026-08-30",
-    "url": "https://www.cnbc.com/2026/08/29/openai-cursor-spacex-model-access.html"
-  },
-  "u:https://fortune.com/2026/08/27/chinese-open-source-ai-is-starting-to-win-over-u-s-businesses": {
-    "title": "Chinese open-source AI is starting to win over U.S. ...",
-    "first_seen": "2026-08-30",
-    "url": "https://fortune.com/2026/08/27/chinese-open-source-ai-is-starting-to-win-over-u-s-businesses"
-  },
-  "u:https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-is-cutting-claude-codes-current-weekly-limits-by-17-percent": {
-    "title": "Anthropic is cutting Claude Code's current weekly limits by 17%",
-    "first_seen": "2026-08-30",
-    "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-is-cutting-claude-codes-current-weekly-limits-by-17-percent"
-  },
-  "u:https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027": {
-    "title": "NVIDIA Announces Financial Results for Second Quarter ...",
-    "first_seen": "2026-08-30",
-    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027"
-  },
-  "u:https://www.rutlandherald.com/online_features/press_releases/worlds-first-autonomous-humanoid-tennis-match-galbot-robots-complete-100-consecutive-rallies/article_b9e67cc0-a7d5-514f-be92-dcd3794c9be1.html": {
-    "title": "World's First Autonomous Humanoid Tennis Match: GALBOT Robots Complete 100+ Consecutive Rallies | Press Releases | rutlandherald.com",
-    "first_seen": "2026-08-30",
-    "url": "https://www.rutlandherald.com/online_features/press_releases/worlds-first-autonomous-humanoid-tennis-match-galbot-robots-complete-100-consecutive-rallies/article_b9e67cc0-a7d5-514f-be92-dcd3794c9be1.html"
-  },
-  "u:https://www.automotivemanufacturingsolutions.com/news/xpeng-takes-the-next-step-with-humanoid-robots/2726328": {
-    "title": "Xpeng takes the next step with humanoid robots",
-    "first_seen": "2026-08-30",
-    "url": "https://www.automotivemanufacturingsolutions.com/news/xpeng-takes-the-next-step-with-humanoid-robots/2726328"
-  },
-  "u:https://www.deltanews.tv/online_features/press_releases/worlds-first-autonomous-humanoid-tennis-match-galbot-robots-complete-100-consecutive-rallies/article_f41974aa-c61c-5284-b9bc-57a1ff142cc6.html": {
-    "title": "World's First Autonomous Humanoid Tennis Match: GALBOT Robots Complete 100+ Consecutive Rallies",
-    "first_seen": "2026-08-30",
-    "url": "https://www.deltanews.tv/online_features/press_releases/worlds-first-autonomous-humanoid-tennis-match-galbot-robots-complete-100-consecutive-rallies/article_f41974aa-c61c-5284-b9bc-57a1ff142cc6.html"
-  },
-  "u:https://aimultiple.com/ai-chip-makers": {
-    "title": "Top 30+ AI Chip Makers: NVIDIA & Its Competitors",
-    "first_seen": "2026-08-30",
-    "url": "https://aimultiple.com/ai-chip-makers"
-  },
-  "u:https://finance.yahoo.com/technology/ai/articles/amazon-just-tripled-order-nvidia-234718526.html": {
-    "title": "Amazon just tripled its order of Nvidia chips over ‘surging demand’",
-    "first_seen": "2026-08-30",
-    "url": "https://finance.yahoo.com/technology/ai/articles/amazon-just-tripled-order-nvidia-234718526.html"
-  },
   "u:https://doi.org/10.17605/osf.io/aqpzc": {
     "title": "Agent Policy Boundary (APB): Cross-Stage Usage-Control Continuity for Autonomous LLM Agents",
     "first_seen": "2026-08-31",
@@ -34558,5 +34433,95 @@
     "title": "What Is an AI Coding Agent? A Practical Guide | AlphaCode",
     "first_seen": "2026-11-28",
     "url": "https://alphacli.github.io/ai-coding-agent"
+  },
+  "u:https://doi.org/10.21837/pm.v24i45.2452": {
+    "title": "AN AFFORDABLE DIGITAL HERITAGE DOCUMENTATION FRAMEWORK USING 3D GAUSSIAN SPLATTING AND WEBGIS DEPLOYMENT",
+    "first_seen": "2026-11-29",
+    "url": "https://doi.org/10.21837/pm.v24i45.2452"
+  },
+  "u:https://doi.org/10.30958/ajs.13-4-3": {
+    "title": "End-to-End Evaluation of AI, Agentic AI, and Autonomous Cybersecurity Systems",
+    "first_seen": "2026-11-29",
+    "url": "https://doi.org/10.30958/ajs.13-4-3"
+  },
+  "u:https://doi.org/10.3390/rs18234107": {
+    "title": "A Cascaded Residual Diffusion Model for Reliable Ensemble Nowcasting",
+    "first_seen": "2026-11-29",
+    "url": "https://doi.org/10.3390/rs18234107"
+  },
+  "u:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": {
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "first_seen": "2026-11-29",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  },
+  "u:https://simonwillison.net/2026/Nov/28/datasette-charts-pie": {
+    "title": "datasette-charts-pie 0.1a0",
+    "first_seen": "2026-11-29",
+    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+  },
+  "u:https://community.openai.com/t/gpt-5-6-sol-is-leaving-the-model-got-better-the-thinking-system-got-worse/1422382": {
+    "title": "GPT‑5.6 Sol Is Leaving. The Model Got Better. The Thinking System Got Worse - ChatGPT - OpenAI Developer Community",
+    "first_seen": "2026-11-29",
+    "url": "https://community.openai.com/t/gpt-5-6-sol-is-leaving-the-model-got-better-the-thinking-system-got-worse/1422382"
+  },
+  "u:https://www.tikr.com/blog/bad-news-for-anthropic-openai-nearly-matches-claude-opus-5-5-at-under-a-fifth-of-the-cost-per-semianalysis": {
+    "title": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis | TIKR.com",
+    "first_seen": "2026-11-29",
+    "url": "https://www.tikr.com/blog/bad-news-for-anthropic-openai-nearly-matches-claude-opus-5-5-at-under-a-fifth-of-the-cost-per-semianalysis"
+  },
+  "u:https://www.linkedin.com/news/story/anthropic-denies-sabotage-claims-as-claude-users-sow-doubt-7825180": {
+    "title": "Anthropic denies sabotage claims as Claude users sow doubt | LinkedIn",
+    "first_seen": "2026-11-29",
+    "url": "https://www.linkedin.com/news/story/anthropic-denies-sabotage-claims-as-claude-users-sow-doubt-7825180"
+  },
+  "u:https://www.reddit.com/r/ClaudeAI/comments/1y7ged8/anthropic_denies_claude_secretly_sabotages": {
+    "title": "Anthropic denies Claude secretly sabotages developers' AI projects, but admits it once hid limits on its top model : r/ClaudeAI",
+    "first_seen": "2026-11-29",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y7ged8/anthropic_denies_claude_secretly_sabotages"
+  },
+  "u:https://www.mindstudio.ai/blog/humanoid-robots-2027-home-factory": {
+    "title": "Humanoid Robots in 2027: Who's Actually Mass-Producing Them? | MindStudio",
+    "first_seen": "2026-11-29",
+    "url": "https://www.mindstudio.ai/blog/humanoid-robots-2027-home-factory"
+  },
+  "u:https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html": {
+    "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+    "first_seen": "2026-11-29",
+    "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html"
+  },
+  "u:https://humanoidroboticstechnology.com/news/realbotix-expands-humanoid-robots-into-ai-powered-hospitality-and-event-automation": {
+    "title": "Realbotix Humanoid Robots Expand into Hospitality - Humanoid Robotics Technology",
+    "first_seen": "2026-11-29",
+    "url": "https://humanoidroboticstechnology.com/news/realbotix-expands-humanoid-robots-into-ai-powered-hospitality-and-event-automation"
+  },
+  "u:https://www.fastcompany.com/91649144/ai-chips-and-whats-so-special-about-nvidias": {
+    "title": "Why are Nvidia’s AI chips special?",
+    "first_seen": "2026-11-29",
+    "url": "https://www.fastcompany.com/91649144/ai-chips-and-whats-so-special-about-nvidias"
+  },
+  "u:https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html": {
+    "title": "Nvidia sellers seek buyers after U.S. China AI rule: Sources",
+    "first_seen": "2026-11-29",
+    "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html"
+  },
+  "u:https://www.reddit.com/r/stocks/comments/1y5g964/nvidia_sellers_seek_new_buyers_as_us_curbs_china": {
+    "title": "Nvidia sellers seek new buyers as U.S. curbs China AI chip ...",
+    "first_seen": "2026-11-29",
+    "url": "https://www.reddit.com/r/stocks/comments/1y5g964/nvidia_sellers_seek_new_buyers_as_us_curbs_china"
+  },
+  "u:https://www.bbc.com/news/articles/cqevr4lnd1nxo": {
+    "title": "Jensen Huang: How the Nvidia scandal exposed the risks of Asia's big AI bet",
+    "first_seen": "2026-11-29",
+    "url": "https://www.bbc.com/news/articles/cqevr4lnd1nxo"
+  },
+  "u:https://mlpills.substack.com/p/weekly-dose-28-ai-agents-can-now": {
+    "title": "Weekly Dose #28 - AI Agents Can Now Approve Code, but Who's Checking Their Work?",
+    "first_seen": "2026-11-29",
+    "url": "https://mlpills.substack.com/p/weekly-dose-28-ai-agents-can-now"
+  },
+  "u:https://elenastack.com/agents.html": {
+    "title": "All Major AI Agents — Comparison Hub | ElenaStack AI",
+    "first_seen": "2026-11-29",
+    "url": "https://elenastack.com/agents.html"
   }
 }
