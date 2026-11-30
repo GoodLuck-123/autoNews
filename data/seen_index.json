@@ -1,104 +1,4 @@
 {
-  "u:https://doi.org/10.17605/osf.io/aqpzc": {
-    "title": "Agent Policy Boundary (APB): Cross-Stage Usage-Control Continuity for Autonomous LLM Agents",
-    "first_seen": "2026-08-31",
-    "url": "https://doi.org/10.17605/osf.io/aqpzc"
-  },
-  "u:https://huggingface.co/papers/2608.27906": {
-    "title": "Rubric-to-Code Credit Assignment for Reinforcement Learning",
-    "first_seen": "2026-08-31",
-    "url": "https://huggingface.co/papers/2608.27906"
-  },
-  "u:https://huggingface.co/papers/2608.28549": {
-    "title": "Video Generative Models as Geometry Learner",
-    "first_seen": "2026-08-31",
-    "url": "https://huggingface.co/papers/2608.28549"
-  },
-  "u:https://huggingface.co/papers/2608.28478": {
-    "title": "Blind Men and the Elephant: Probing the Epistemic Myopia of LLMs under Long-Tail Divergent Knowledge",
-    "first_seen": "2026-08-31",
-    "url": "https://huggingface.co/papers/2608.28478"
-  },
-  "u:https://huggingface.co/papers/2608.28476": {
-    "title": "ContextPilot: Teaching Agents for Proactive Context Management via Fine-grained RL",
-    "first_seen": "2026-08-31",
-    "url": "https://huggingface.co/papers/2608.28476"
-  },
-  "u:https://github.com/p-e-w/heretic": {
-    "title": "p-e-w/heretic",
-    "first_seen": "2026-08-31",
-    "url": "https://github.com/p-e-w/heretic"
-  },
-  "u:https://github.com/majd/ipatool": {
-    "title": "majd/ipatool",
-    "first_seen": "2026-08-31",
-    "url": "https://github.com/majd/ipatool"
-  },
-  "u:https://github.com/punkpeye/awesome-mcp-servers": {
-    "title": "punkpeye/awesome-mcp-servers",
-    "first_seen": "2026-08-31",
-    "url": "https://github.com/punkpeye/awesome-mcp-servers"
-  },
-  "u:https://github.com/pollen-robotics/microduck_rl": {
-    "title": "pollen-robotics/microduck_rl",
-    "first_seen": "2026-08-31",
-    "url": "https://github.com/pollen-robotics/microduck_rl"
-  },
-  "u:https://github.com/corsairdev/corsair": {
-    "title": "corsairdev/corsair",
-    "first_seen": "2026-08-31",
-    "url": "https://github.com/corsairdev/corsair"
-  },
-  "u:https://github.com/colinhacks/zod": {
-    "title": "colinhacks/zod",
-    "first_seen": "2026-08-31",
-    "url": "https://github.com/colinhacks/zod"
-  },
-  "u:https://github.com/livekit/agents": {
-    "title": "livekit/agents",
-    "first_seen": "2026-08-31",
-    "url": "https://github.com/livekit/agents"
-  },
-  "u:https://simonwillison.net/2026/Aug/30/understanding-chatgpt-work": {
-    "title": "Understanding ChatGPT Work",
-    "first_seen": "2026-08-31",
-    "url": "https://simonwillison.net/2026/Aug/30/understanding-chatgpt-work/"
-  },
-  "u:https://applemagazine.com/cursor-openai-model-cutoff-mac-developers/amp": {
-    "title": "Cursor Faces OpenAI Model Cutoff: What Mac Developers Need to Know Before November 12 - AppleMagazine",
-    "first_seen": "2026-08-31",
-    "url": "https://applemagazine.com/cursor-openai-model-cutoff-mac-developers/amp"
-  },
-  "u:https://www.bain.com/about/media-center/press-releases/2026/bain-company-announces-partnership-with-anthropic-to-accelerate-clients-enterprise-ai-transformations": {
-    "title": "Bain & Company announces partnership with Anthropic to ...",
-    "first_seen": "2026-08-31",
-    "url": "https://www.bain.com/about/media-center/press-releases/2026/bain-company-announces-partnership-with-anthropic-to-accelerate-clients-enterprise-ai-transformations"
-  },
-  "u:https://www.xpeng.com/pressroom/news/01a03797fccda01e0de68a02a256006a": {
-    "title": "XPENG Robotics Raises US$900M for Humanoid Robots",
-    "first_seen": "2026-08-31",
-    "url": "https://www.xpeng.com/pressroom/news/01a03797fccda01e0de68a02a256006a"
-  },
-  "u:https://www.xpeng.com/news/01a03797fccda01e0de68a02a256006a": {
-    "title": "XPENG Robotics Raises US$900M for Humanoid Robots",
-    "first_seen": "2026-08-31",
-    "url": "https://www.xpeng.com/news/01a03797fccda01e0de68a02a256006a"
-  },
-  "u:https://mashable.com/tech/hugging-face-microduck-open-source-robot-duck": {
-    "title": "Hugging Face launches Microduck, a $399 open-source ...",
-    "first_seen": "2026-08-31",
-    "url": "https://mashable.com/tech/hugging-face-microduck-open-source-robot-duck"
-  },
-  "u:https://eu.36kr.com/en/p/3952887367646337": {
-    "title": "2026 World Robot Conference Successfully Concluded in Beijing - Key Highlights & Outcomes",
-    "first_seen": "2026-08-31",
-    "url": "https://eu.36kr.com/en/p/3952887367646337"
-  },
-  "u:https://towardsdatascience.com/how-to-work-with-ai-coding-agents": {
-    "title": "How to Work with AI Coding Agents",
-    "first_seen": "2026-08-31",
-    "url": "https://towardsdatascience.com/how-to-work-with-ai-coding-agents"
-  },
   "u:https://arxiv.org/abs/2608.30657v1": {
     "title": "InfraOcc: An Infrastructure Occupancy Benchmark with Static-to-Dynamic Reasoning",
     "first_seen": "2026-09-01",
@@ -34523,5 +34423,105 @@
     "title": "All Major AI Agents — Comparison Hub | ElenaStack AI",
     "first_seen": "2026-11-29",
     "url": "https://elenastack.com/agents.html"
+  },
+  "u:https://doi.org/10.1177/00811750261506352": {
+    "title": "AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction",
+    "first_seen": "2026-11-30",
+    "url": "https://doi.org/10.1177/00811750261506352"
+  },
+  "u:https://doi.org/10.48550/arxiv.2605.11986": {
+    "title": "On the Limitations of Large Language Models for Conceptual Database Modeling",
+    "first_seen": "2026-11-30",
+    "url": "https://doi.org/10.48550/arxiv.2605.11986"
+  },
+  "u:https://doi.org/10.1145/3829339.3847836": {
+    "title": "BIFE: Better Interaction, Fewer Errors for Minute-Long Video Generation",
+    "first_seen": "2026-11-30",
+    "url": "https://doi.org/10.1145/3829339.3847836"
+  },
+  "u:https://doi.org/10.1145/3829339.3847854": {
+    "title": "SplatBench: Benchmarking Interaction with Gaussian Splatting on the Web",
+    "first_seen": "2026-11-30",
+    "url": "https://doi.org/10.1145/3829339.3847854"
+  },
+  "u:https://doi.org/10.1145/3829339.3847823": {
+    "title": "Macro3DGS: Sharp 3D Gaussian Splatting of Macro-Scale Subjects from Sparse Focal Slices",
+    "first_seen": "2026-11-30",
+    "url": "https://doi.org/10.1145/3829339.3847823"
+  },
+  "u:https://doi.org/10.21468/scipostphyscodeb.89": {
+    "title": "HEPTAPOD: Orchestrating high energy physics workflows towards autonomous agency",
+    "first_seen": "2026-11-30",
+    "url": "https://doi.org/10.21468/scipostphyscodeb.89"
+  },
+  "u:https://doi.org/10.55041/ijsrem69098": {
+    "title": "Agentic AI & Autonomous Financial Co-Pilots: Transforming Decision-Making, Unit Economics, and Operational Risk in the Financial Sector",
+    "first_seen": "2026-11-30",
+    "url": "https://doi.org/10.55041/ijsrem69098"
+  },
+  "u:https://doi.org/10.1145/3838593": {
+    "title": "Collaborative Inference and Learning between Edge SLMs and Cloud LLMs: A Survey of Algorithms, Execution, and Open Challenges",
+    "first_seen": "2026-11-30",
+    "url": "https://doi.org/10.1145/3838593"
+  },
+  "u:https://simonwillison.net/2026/Nov/29/lennys-podcast": {
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "first_seen": "2026-11-30",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+  },
+  "u:https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-5-6-fans-mourn-models-demise-as-openai-confirms-retirement-date-but-its-gpt-6-2-replacement-is-already-rolling-out": {
+    "title": "ChatGPT-5.6 fans mourn model’s demise as OpenAI confirms retirement date — but its GPT-6.2 replacement is already rolling out | TechRadar",
+    "first_seen": "2026-11-30",
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-5-6-fans-mourn-models-demise-as-openai-confirms-retirement-date-but-its-gpt-6-2-replacement-is-already-rolling-out"
+  },
+  "u:https://news.hamidun.com/en/news/18600/anthropic-denies-sabotage-in-claude-but-admits-fable-5-gave": {
+    "title": "Anthropic denies sabotage in Claude, but admits Fable 5 gave clipped answers for two days — Hamidun News",
+    "first_seen": "2026-11-30",
+    "url": "https://news.hamidun.com/en/news/18600/anthropic-denies-sabotage-in-claude-but-admits-fable-5-gave"
+  },
+  "u:https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development": {
+    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+    "first_seen": "2026-11-30",
+    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development"
+  },
+  "u:https://timesofindia.indiatimes.com/technology/tech-news/startup-founder-claims-claude-sabotages-ai-work-at-every-stage-anthropic-says-yes-it-sometimes-makes-mistakes-and-other-agents-might-identify-them-but-this-isnt-/articleshow/136262569.cms": {
+    "title": "Startup founder claims Claude sabotages AI work 'at every stage'; Anthropic says: Yes, it sometimes makes mistakes, and other agents might identify them, but this isn't … - The Times of India",
+    "first_seen": "2026-11-30",
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/startup-founder-claims-claude-sabotages-ai-work-at-every-stage-anthropic-says-yes-it-sometimes-makes-mistakes-and-other-agents-might-identify-them-but-this-isnt-/articleshow/136262569.cms"
+  },
+  "u:https://shattered.io/samsung-humanoid-robot-90-minute-board-demo-ces-2027-debut-nov-29": {
+    "title": "Samsung Humanoid Robot: 90-Min Demo, CES 2027 Debut",
+    "first_seen": "2026-11-30",
+    "url": "https://shattered.io/samsung-humanoid-robot-90-minute-board-demo-ces-2027-debut-nov-29"
+  },
+  "u:https://www.rttnews.com/3718782/samsung-set-to-unveil-first-humanoid-robot-reports.aspx": {
+    "title": "Samsung Set To Unveil First Humanoid Robot : Reports",
+    "first_seen": "2026-11-30",
+    "url": "https://www.rttnews.com/3718782/samsung-set-to-unveil-first-humanoid-robot-reports.aspx"
+  },
+  "u:https://gadgetsnow.indiatimes.com/tech-news/samsung-to-unveil-its-first-humanoid-robot-at-ces-2027-a-person-familiar-says/articleshow/136262715.cms": {
+    "title": "Samsung To Unveil Its First Humanoid Robot At CES 2027, A Person Familiar Says",
+    "first_seen": "2026-11-30",
+    "url": "https://gadgetsnow.indiatimes.com/tech-news/samsung-to-unveil-its-first-humanoid-robot-at-ces-2027-a-person-familiar-says/articleshow/136262715.cms"
+  },
+  "u:https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces": {
+    "title": "Samsung Will Reportedly Reveal Its First Humanoid Robot At CES",
+    "first_seen": "2026-11-30",
+    "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces"
+  },
+  "u:https://www.nvidia.com/en-us": {
+    "title": "World Leader in AI Computing",
+    "first_seen": "2026-11-30",
+    "url": "https://www.nvidia.com/en-us"
+  },
+  "u:https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license": {
+    "title": "Nvidia stops AI GPU shipments to Southeast Asia amid purported China cloud access ban, report claims — data centers in Singapore, other countries, in trouble as Commerce Department requires cloud providers to obtain export license | Tom's Hardware",
+    "first_seen": "2026-11-30",
+    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license"
+  },
+  "u:https://www.betterclaw.io/blog/free-ai-coding-agents": {
+    "title": "Free AI Coding Agents (2026): Which Are Actually Unlimited?",
+    "first_seen": "2026-11-30",
+    "url": "https://www.betterclaw.io/blog/free-ai-coding-agents"
   }
 }
