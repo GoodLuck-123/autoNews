@@ -1,104 +1,4 @@
 {
-  "u:https://doi.org/10.3390/app16178822": {
-    "title": "Review of Key Technologies for Harvesting Embodied Intelligent Robots in Facility Horticulture: From Multimodal Active Sensing to Self-Evolving Closed Loops",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.3390/app16178822"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.03344": {
-    "title": "Large-Language Models as a Cognitive Virus",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.48550/arxiv.2609.03344"
-  },
-  "u:https://doi.org/10.3205/26gma224": {
-    "title": "Large Language Models in Lehr- und Prüfungsszenarien",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.3205/26gma224"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.03557": {
-    "title": "Building Pretraining Data for World Models: An Unreal Engine-Based Pipeline for Action-Conditioned Video Generation",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.48550/arxiv.2609.03557"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.03673": {
-    "title": "Do Video Generators Track the World Across Segments? A Benchmark and Method for World-State Reasoning in Video Continuation",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.48550/arxiv.2609.03673"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.04200": {
-    "title": "Principia: Relational Physics Tests for Video Models",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.48550/arxiv.2609.04200"
-  },
-  "u:https://doi.org/10.3758/s13428-026-03158-y": {
-    "title": "Ensemble clustering: A practical tutorial",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.3758/s13428-026-03158-y"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.03304": {
-    "title": "AnyGS2Mesh: Feed-Forward Mesh Reconstruction from 3D Gaussian Splatting with Arbitrary-Resolution Views",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.48550/arxiv.2609.03304"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.03534": {
-    "title": "TruncGradGS: Improved 3D Gaussian Splatting via Truncated Gradient Updates",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.48550/arxiv.2609.03534"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.03334": {
-    "title": "Laplacian Frequency Hierarchies for Efficient 3D Gaussian Splatting Training",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.48550/arxiv.2609.03334"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.03447": {
-    "title": "STARS-GS: Structure-Aware Regularized Gaussian Splatting for Large-Scale Aerial Surface Reconstruction",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.48550/arxiv.2609.03447"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.04090": {
-    "title": "Conditioning Degenerate Diffusion Models",
-    "first_seen": "2026-09-06",
-    "url": "https://doi.org/10.48550/arxiv.2609.04090"
-  },
-  "u:https://github.com/BraveOPotato/FckSignups": {
-    "title": "BraveOPotato/FckSignups",
-    "first_seen": "2026-09-06",
-    "url": "https://github.com/BraveOPotato/FckSignups"
-  },
-  "u:https://github.com/WorldFlowAI/everything-claude-code": {
-    "title": "WorldFlowAI/everything-claude-code",
-    "first_seen": "2026-09-06",
-    "url": "https://github.com/WorldFlowAI/everything-claude-code"
-  },
-  "u:https://openai.com/index/gpt-6-astra": {
-    "title": "GPT-6 Astra: A new generation of intelligence",
-    "first_seen": "2026-09-06",
-    "url": "https://openai.com/index/gpt-6-astra"
-  },
-  "u:https://simonwillison.net/2026/Sep/5/introducing-gpt-6-astra-for-developers": {
-    "title": "Introducing GPT-6 Astra for developers",
-    "first_seen": "2026-09-06",
-    "url": "https://simonwillison.net/2026/Sep/5/introducing-gpt-6-astra-for-developers/"
-  },
-  "u:https://simonwillison.net/2026/Sep/5/blender-coding-agents-macos": {
-    "title": "Using Blender with coding agents on macOS",
-    "first_seen": "2026-09-06",
-    "url": "https://simonwillison.net/2026/Sep/5/blender-coding-agents-macos/"
-  },
-  "u:https://www.anthropic.com/claude-fable-and-mythos-5-1": {
-    "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1 \\ Anthropic \\ Anthropic",
-    "first_seen": "2026-09-06",
-    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
-  },
-  "u:https://finance.biggo.com/news/f946b229-ffdf-4471-a637-bf8798dd9aec": {
-    "title": "Goldman Sachs sharply raises humanoid robot outlook; 2035 market size seen reaching $138 billion — BigGo Finance",
-    "first_seen": "2026-09-06",
-    "url": "https://finance.biggo.com/news/f946b229-ffdf-4471-a637-bf8798dd9aec"
-  },
-  "u:https://www.chinadaily.com.cn/a/202609/04/WS6a99ff04e4b06d4aa055c44d_2.html": {
-    "title": "One giant leap for humanoid kind",
-    "first_seen": "2026-09-06",
-    "url": "https://www.chinadaily.com.cn/a/202609/04/WS6a99ff04e4b06d4aa055c44d_2.html"
-  },
   "u:https://arxiv.org/abs/2609.05325v1": {
     "title": "FIRE-LIVWO: Robust LiDAR-Inertial-Visual-Wheel Odometry via Failure-Immune mmWave Radar Enhancement",
     "first_seen": "2026-09-07",
@@ -35823,5 +35723,110 @@
     "title": "Nvidia Plans 200,000 GPUs for Israel AI Factories by 2030",
     "first_seen": "2026-12-05",
     "url": "https://x.com/i/trending/2127457249576530016"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.05701": {
+    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "first_seen": "2026-12-06",
+    "url": "https://doi.org/10.48550/arxiv.2612.05701"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.05165": {
+    "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
+    "first_seen": "2026-12-06",
+    "url": "https://doi.org/10.48550/arxiv.2612.05165"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.04936": {
+    "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+    "first_seen": "2026-12-06",
+    "url": "https://doi.org/10.48550/arxiv.2612.04936"
+  },
+  "u:https://github.com/jundot/omlx": {
+    "title": "jundot/omlx",
+    "first_seen": "2026-12-06",
+    "url": "https://github.com/jundot/omlx"
+  },
+  "u:https://github.com/unslothai/unsloth": {
+    "title": "unslothai/unsloth",
+    "first_seen": "2026-12-06",
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  "u:https://github.com/Niko1221/Strata": {
+    "title": "Niko1221/Strata",
+    "first_seen": "2026-12-06",
+    "url": "https://github.com/Niko1221/Strata"
+  },
+  "u:https://github.com/Alishahryar1/free-claude-code": {
+    "title": "Alishahryar1/free-claude-code",
+    "first_seen": "2026-12-06",
+    "url": "https://github.com/Alishahryar1/free-claude-code"
+  },
+  "u:https://github.com/figma/mcp-server-guide": {
+    "title": "figma/mcp-server-guide",
+    "first_seen": "2026-12-06",
+    "url": "https://github.com/figma/mcp-server-guide"
+  },
+  "u:https://github.com/VoltAgent/awesome-design-md": {
+    "title": "VoltAgent/awesome-design-md",
+    "first_seen": "2026-12-06",
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  "u:https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "first_seen": "2026-12-06",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  "u:https://simonwillison.net/2026/Dec/5/datasette-llm": {
+    "title": "datasette-llm 0.2a0",
+    "first_seen": "2026-12-06",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+  },
+  "u:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": {
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "first_seen": "2026-12-06",
+    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+  },
+  "u:https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web": {
+    "title": "Anthropic rolling out a new look for Claude on the web",
+    "first_seen": "2026-12-06",
+    "url": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web"
+  },
+  "u:https://meobserver.news/technology/2026/11/30/samsung-targets-humanoid-robotics-market-with-first-robot-debut-in-january-2027": {
+    "title": "Samsung Targets Humanoid Robotics Market with First Robot Debut in January 2027 - The Middle East Observer",
+    "first_seen": "2026-12-06",
+    "url": "https://meobserver.news/technology/2026/11/30/samsung-targets-humanoid-robotics-market-with-first-robot-debut-in-january-2027"
+  },
+  "u:https://ground.news/article/everyone-wants-to-make-a-humanoid-robot-so-lg-is-also-bringing-its-bipedal-cloid-to-ces-2027-in-january": {
+    "title": "Everyone wants to make a humanoid robot, so LG is also bringing its bipedal Cloid to CES 2027 in January",
+    "first_seen": "2026-12-06",
+    "url": "https://ground.news/article/everyone-wants-to-make-a-humanoid-robot-so-lg-is-also-bringing-its-bipedal-cloid-to-ces-2027-in-january"
+  },
+  "u:https://www.koreajoongangdaily.com/business/samsung-set-to-unveil-first-humanoid-robot-at-ces-2027/12996458": {
+    "title": "Samsung to unveil first humanoid robot at CES 2027",
+    "first_seen": "2026-12-06",
+    "url": "https://www.koreajoongangdaily.com/business/samsung-set-to-unveil-first-humanoid-robot-at-ces-2027/12996458"
+  },
+  "u:https://abcnews.com/Business/wireStory/nvidia-unveil-plans-ai-factory-build-israel-138538958": {
+    "title": "Nvidia and others unveil plans for AI factory build-out in Israel - ABC News",
+    "first_seen": "2026-12-06",
+    "url": "https://abcnews.com/Business/wireStory/nvidia-unveil-plans-ai-factory-build-israel-138538958"
+  },
+  "u:https://www.facebook.com/timesofisrael/posts/nvidia-will-supply-more-than-200000-ai-chips-over-the-next-four-years-for-ai-dat/1468792668736521": {
+    "title": "The Times of Israel on Facebook: \"Nvidia will supply more than 200,000 AI chips over the next four years for AI data centers in Israel…\"",
+    "first_seen": "2026-12-06",
+    "url": "https://www.facebook.com/timesofisrael/posts/nvidia-will-supply-more-than-200000-ai-chips-over-the-next-four-years-for-ai-dat/1468792668736521"
+  },
+  "u:https://www.kellton.com/kellton-tech-blog/best-ai-coding-assistants": {
+    "title": "Best AI Coding Assistants in 2027: Free vs. Paid",
+    "first_seen": "2026-12-06",
+    "url": "https://www.kellton.com/kellton-tech-blog/best-ai-coding-assistants"
+  },
+  "u:https://www.coderabbit.ai/blog/ai-coding-agents-are-changing-the-economics-of-code-review": {
+    "title": "AI coding agents are changing the economics of code review",
+    "first_seen": "2026-12-06",
+    "url": "https://www.coderabbit.ai/blog/ai-coding-agents-are-changing-the-economics-of-code-review"
+  },
+  "u:https://medium.com/@thyzmile24/5-ai-coding-agents-compared-which-one-actually-helps-you-code-faster-62d754a37bcb": {
+    "title": "Medium",
+    "first_seen": "2026-12-06",
+    "url": "https://medium.com/@thyzmile24/5-ai-coding-agents-compared-which-one-actually-helps-you-code-faster-62d754a37bcb"
   }
 }
