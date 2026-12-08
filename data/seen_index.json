@@ -1,74 +1,4 @@
 {
-  "u:https://doi.org/10.1016/j.jhydrol.2026.136358": {
-    "title": "Grounding large language models in hydrologic modelling",
-    "first_seen": "2026-09-08",
-    "url": "https://doi.org/10.1016/j.jhydrol.2026.136358"
-  },
-  "u:https://github.com/mksglu/context-mode": {
-    "title": "mksglu/context-mode",
-    "first_seen": "2026-09-08",
-    "url": "https://github.com/mksglu/context-mode"
-  },
-  "u:https://github.com/bytedance/deer-flow": {
-    "title": "bytedance/deer-flow",
-    "first_seen": "2026-09-08",
-    "url": "https://github.com/bytedance/deer-flow"
-  },
-  "u:https://openai.com/index/supporting-independent-journalism-in-ukraine": {
-    "title": "Supporting independent journalism in Ukraine",
-    "first_seen": "2026-09-08",
-    "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine"
-  },
-  "u:https://simonwillison.net/2026/Sep/7/llm": {
-    "title": "llm 0.35",
-    "first_seen": "2026-09-08",
-    "url": "https://simonwillison.net/2026/Sep/7/llm/"
-  },
-  "u:https://simonwillison.net/2026/Sep/7/creepy-crawlies": {
-    "title": "Creepy crawlies",
-    "first_seen": "2026-09-08",
-    "url": "https://simonwillison.net/2026/Sep/7/creepy-crawlies/"
-  },
-  "u:https://simonwillison.net/2026/Sep/7/jakub-pachocki": {
-    "title": "Quoting Jakub Pachocki",
-    "first_seen": "2026-09-08",
-    "url": "https://simonwillison.net/2026/Sep/7/jakub-pachocki/"
-  },
-  "u:https://simonwillison.net/2026/Sep/7/video-compressor": {
-    "title": "Video compressor",
-    "first_seen": "2026-09-08",
-    "url": "https://simonwillison.net/2026/Sep/7/video-compressor/"
-  },
-  "u:https://simonwillison.net/2026/Sep/7/equal-earth": {
-    "title": "Mercator ↔ Equal Earth",
-    "first_seen": "2026-09-08",
-    "url": "https://simonwillison.net/2026/Sep/7/equal-earth/"
-  },
-  "u:https://interestingengineering.com/ai-robotics/video-chinese-firm-releases-11430-robot-trajectories-to-advance-research": {
-    "title": "Chinese firm releases 11,430 robot trajectories furthering research",
-    "first_seen": "2026-09-08",
-    "url": "https://interestingengineering.com/ai-robotics/video-chinese-firm-releases-11430-robot-trajectories-to-advance-research"
-  },
-  "u:https://www.britannica.com/money/NVIDIA-Corporation": {
-    "title": "NVIDIA Corporation | History, GPUs, & Artificial Intelligence",
-    "first_seen": "2026-09-08",
-    "url": "https://www.britannica.com/money/NVIDIA-Corporation"
-  },
-  "u:https://cryptonews.net/news/blockchain/33389007": {
-    "title": "Hedera Launches AI Coding Agent with Live Access",
-    "first_seen": "2026-09-08",
-    "url": "https://cryptonews.net/news/blockchain/33389007"
-  },
-  "u:https://capitalfm.africa/zoho-launches-agent-ready-paas-to-streamline-ai-generated-code-to-production": {
-    "title": "Zoho Launches Agent-Ready PaaS To Streamline AI-Generated Code To Production",
-    "first_seen": "2026-09-08",
-    "url": "https://capitalfm.africa/zoho-launches-agent-ready-paas-to-streamline-ai-generated-code-to-production"
-  },
-  "u:https://shattered.io/grok-4-5-launch-coding-agents-2026": {
-    "title": "Grok 4.5 Launches at $2/$6 to Chase OpenAI, Anthropic [2026]",
-    "first_seen": "2026-09-08",
-    "url": "https://shattered.io/grok-4-5-launch-coding-agents-2026"
-  },
   "u:https://doi.org/10.1007/978-3-032-37664-0_10": {
     "title": "The Effect of Quantization on Memorization in Large Language Models",
     "first_seen": "2026-09-09",
@@ -35848,5 +35778,200 @@
     "title": "AI Code Tools: Complete Guide for Developers in 2026",
     "first_seen": "2026-12-07",
     "url": "https://www.codesubmit.com/blog/ai-code-tools"
+  },
+  "u:https://huggingface.co/papers/2612.11620": {
+    "title": "What Learned KV-Cache Compensation Actually Repairs",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.11620"
+  },
+  "u:https://huggingface.co/papers/2612.10823": {
+    "title": "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.10823"
+  },
+  "u:https://huggingface.co/papers/2612.11702": {
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.11702"
+  },
+  "u:https://huggingface.co/papers/2612.10041": {
+    "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.10041"
+  },
+  "u:https://huggingface.co/papers/2612.11533": {
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.11533"
+  },
+  "u:https://huggingface.co/papers/2612.11007": {
+    "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.11007"
+  },
+  "u:https://huggingface.co/papers/2611.40377": {
+    "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2611.40377"
+  },
+  "u:https://huggingface.co/papers/2612.10880": {
+    "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.10880"
+  },
+  "u:https://huggingface.co/papers/2612.11222": {
+    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.11222"
+  },
+  "u:https://huggingface.co/papers/2612.11034": {
+    "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.11034"
+  },
+  "u:https://huggingface.co/papers/2612.09018": {
+    "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.09018"
+  },
+  "u:https://huggingface.co/papers/2612.10365": {
+    "title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.10365"
+  },
+  "u:https://huggingface.co/papers/2612.10066": {
+    "title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.10066"
+  },
+  "u:https://huggingface.co/papers/2612.10424": {
+    "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.10424"
+  },
+  "u:https://huggingface.co/papers/2612.10354": {
+    "title": "Nanolize Code with Agents",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.10354"
+  },
+  "u:https://huggingface.co/papers/2612.09015": {
+    "title": "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment",
+    "first_seen": "2026-12-08",
+    "url": "https://huggingface.co/papers/2612.09015"
+  },
+  "u:https://github.com/jesdga95/basalt": {
+    "title": "jesdga95/basalt",
+    "first_seen": "2026-12-08",
+    "url": "https://github.com/jesdga95/basalt"
+  },
+  "u:https://github.com/magnitudedev/magnitude": {
+    "title": "magnitudedev/magnitude",
+    "first_seen": "2026-12-08",
+    "url": "https://github.com/magnitudedev/magnitude"
+  },
+  "u:https://github.com/flectar/mail": {
+    "title": "flectar/mail",
+    "first_seen": "2026-12-08",
+    "url": "https://github.com/flectar/mail"
+  },
+  "u:https://github.com/jackwener/OpenCLI": {
+    "title": "jackwener/OpenCLI",
+    "first_seen": "2026-12-08",
+    "url": "https://github.com/jackwener/OpenCLI"
+  },
+  "u:https://github.com/tt-a1i/archify": {
+    "title": "tt-a1i/archify",
+    "first_seen": "2026-12-08",
+    "url": "https://github.com/tt-a1i/archify"
+  },
+  "u:https://github.com/BitterSecurity/Decepticon": {
+    "title": "BitterSecurity/Decepticon",
+    "first_seen": "2026-12-08",
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  "u:https://simonwillison.net/2026/Dec/7/llm": {
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "first_seen": "2026-12-08",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/"
+  },
+  "u:https://simonwillison.net/2026/Dec/7/transcribe-2": {
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "first_seen": "2026-12-08",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+  },
+  "u:https://simonwillison.net/2026/Dec/7/datasette-llm-2": {
+    "title": "datasette-llm 0.3a0",
+    "first_seen": "2026-12-08",
+    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
+  },
+  "u:https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
+    "title": "LLM UI Smells & How to Avoid Them",
+    "first_seen": "2026-12-08",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+  },
+  "u:https://community.openai.com/t/postpone-the-retirement-of-gpt-5-6-until-chatgpt-has-a-better-successor/1426586": {
+    "title": "Postpone the retirement of GPT-5.6 until ChatGPT has a better successor - Feature requests - OpenAI Developer Community",
+    "first_seen": "2026-12-08",
+    "url": "https://community.openai.com/t/postpone-the-retirement-of-gpt-5-6-until-chatgpt-has-a-better-successor/1426586"
+  },
+  "u:https://www.anthropic.com/news/joint-statement-cryptography": {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "first_seen": "2026-12-08",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  "u:https://www.anthropic.com/research/wellbeing-ai-use": {
+    "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+    "first_seen": "2026-12-08",
+    "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+  },
+  "u:https://www.originofbots.com/articles/famous-humanoid-robots-in-sophia-ameca-atlas-optimus-and-the-rest-explained": {
+    "title": "Famous Humanoid Robots in 2027: Who They Are, What They Do",
+    "first_seen": "2026-12-08",
+    "url": "https://www.originofbots.com/articles/famous-humanoid-robots-in-sophia-ameca-atlas-optimus-and-the-rest-explained"
+  },
+  "u:https://www.reuters.com/business/media-telecom/china-unveils-humanoid-military-robot-ahead-zhuhai-air-show-2026-12-03": {
+    "title": "China unveils humanoid military robot ahead of Zhuhai air show",
+    "first_seen": "2026-12-08",
+    "url": "https://www.reuters.com/business/media-telecom/china-unveils-humanoid-military-robot-ahead-zhuhai-air-show-2026-12-03"
+  },
+  "u:https://www.channelnewsasia.com/world/humanoid-ai-robot-new-york-6603986": {
+    "title": "US$89,000 humanoid AI robot hits the streets of New York - CNA",
+    "first_seen": "2026-12-08",
+    "url": "https://www.channelnewsasia.com/world/humanoid-ai-robot-new-york-6603986"
+  },
+  "u:https://www.bbc.com/news/articles/ckpdwyxg0nn7o": {
+    "title": "China seeks to regulate relationships between humans and robots",
+    "first_seen": "2026-12-08",
+    "url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o"
+  },
+  "u:https://www.facebook.com/FoxNews/posts/nvidia-is-unveiling-a-massive-ai-infrastructure-build-out-in-israel-deploying-ov/1671386204851235": {
+    "title": "Fox News on Facebook: \"Nvidia is unveiling a massive AI infrastructure build-out in Israel, deploying over 200,000 advanced…\"",
+    "first_seen": "2026-12-08",
+    "url": "https://www.facebook.com/FoxNews/posts/nvidia-is-unveiling-a-massive-ai-infrastructure-build-out-in-israel-deploying-ov/1671386204851235"
+  },
+  "u:https://finance.yahoo.com/markets/stocks/articles/where-nvidia-stock-5-years-062002455.html": {
+    "title": "Where Will Nvidia Stock Be in 5 Years?",
+    "first_seen": "2026-12-08",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/where-nvidia-stock-5-years-062002455.html"
+  },
+  "u:https://finance.yahoo.com/technology/articles/jensen-huang-reveals-nvidia-chip-045539240.html": {
+    "title": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
+    "first_seen": "2026-12-08",
+    "url": "https://finance.yahoo.com/technology/articles/jensen-huang-reveals-nvidia-chip-045539240.html"
+  },
+  "u:https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro": {
+    "title": "You can now build apps with AI coding agents in FileMaker Pro - 9to5Mac",
+    "first_seen": "2026-12-08",
+    "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro"
+  },
+  "u:https://emergent.sh/news/lpm-runs-many-claude-code-codex-sessions-over": {
+    "title": "Lpm Runs Many Claude Code and Codex Sessions Over SSH",
+    "first_seen": "2026-12-08",
+    "url": "https://emergent.sh/news/lpm-runs-many-claude-code-codex-sessions-over"
+  },
+  "u:https://note.com/kazu_t/n/ne43dfd530090": {
+    "title": "Which Are the Major AI Coding Agents? A Thorough Explanation of the Differences and How to Choose Among 8 Products [December 2026 Edition]｜kazu@生成AI×教育 / 谷 一徳 | AI Academy創業 / AI顧問",
+    "first_seen": "2026-12-08",
+    "url": "https://note.com/kazu_t/n/ne43dfd530090?hl=en"
   }
 }
