@@ -1,129 +1,4 @@
 {
-  "u:https://doi.org/10.1007/978-3-032-37664-0_10": {
-    "title": "The Effect of Quantization on Memorization in Large Language Models",
-    "first_seen": "2026-09-09",
-    "url": "https://doi.org/10.1007/978-3-032-37664-0_10"
-  },
-  "u:https://doi.org/10.1007/978-3-032-37667-1_15": {
-    "title": "Trainable Vector Quantization for Large Language Models",
-    "first_seen": "2026-09-09",
-    "url": "https://doi.org/10.1007/978-3-032-37667-1_15"
-  },
-  "u:https://doi.org/10.5281/zenodo.22646929": {
-    "title": "Semantic Drift in Iterated LLM Paraphrase Chains: Model Architecture, Scale, Quantization, Serving Infrastructure, and Prompt Engineering",
-    "first_seen": "2026-09-09",
-    "url": "https://doi.org/10.5281/zenodo.22646929"
-  },
-  "u:https://doi.org/10.5281/zenodo.22646928": {
-    "title": "Semantic Drift in Iterated LLM Paraphrase Chains: Model Architecture, Scale, Quantization, Serving Infrastructure, and Prompt Engineering",
-    "first_seen": "2026-09-09",
-    "url": "https://doi.org/10.5281/zenodo.22646928"
-  },
-  "u:https://doi.org/10.5281/zenodo.22646930": {
-    "title": "Semantic Drift Across Qwen Generations: Reproducibility, Thinking Mode, Serving Stack, and What Cosine Similarity Misses in Iterated Paraphrase Chains",
-    "first_seen": "2026-09-09",
-    "url": "https://doi.org/10.5281/zenodo.22646930"
-  },
-  "u:https://doi.org/10.5281/zenodo.22646931": {
-    "title": "Semantic Drift Across Qwen Generations: Reproducibility, Thinking Mode, Serving Stack, and What Cosine Similarity Misses in Iterated Paraphrase Chains",
-    "first_seen": "2026-09-09",
-    "url": "https://doi.org/10.5281/zenodo.22646931"
-  },
-  "u:https://github.com/ayghri/i-have-adhd": {
-    "title": "ayghri/i-have-adhd",
-    "first_seen": "2026-09-09",
-    "url": "https://github.com/ayghri/i-have-adhd"
-  },
-  "u:https://github.com/openai/plugins": {
-    "title": "openai/plugins",
-    "first_seen": "2026-09-09",
-    "url": "https://github.com/openai/plugins"
-  },
-  "u:https://openai.com/index/codex-quantum-computing-experiments": {
-    "title": "How GPT-5.6 Sol helps run quantum computing experiments",
-    "first_seen": "2026-09-09",
-    "url": "https://openai.com/index/codex-quantum-computing-experiments"
-  },
-  "u:https://openai.com/index/introducing-chatgpt-images-2-5": {
-    "title": "Introducing ChatGPT Images 2.5",
-    "first_seen": "2026-09-09",
-    "url": "https://openai.com/index/introducing-chatgpt-images-2-5"
-  },
-  "u:https://openai.com/index/teen-development-research-grants": {
-    "title": "Funding grants for new research into AI and teen development",
-    "first_seen": "2026-09-09",
-    "url": "https://openai.com/index/teen-development-research-grants"
-  },
-  "u:https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms": {
-    "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
-    "first_seen": "2026-09-09",
-    "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms"
-  },
-  "u:https://huggingface.co/blog/MultiverseComputingCAI/safety-for-whom": {
-    "title": "Safety for Whom? Refusing the Right Subset of a Topic, Not the Whole Topic",
-    "first_seen": "2026-09-09",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/safety-for-whom"
-  },
-  "u:https://simonwillison.net/2026/Sep/8/on-navier-stokes": {
-    "title": "On the Navier–Stokes Millennium Prize Problem",
-    "first_seen": "2026-09-09",
-    "url": "https://simonwillison.net/2026/Sep/8/on-navier-stokes/"
-  },
-  "u:https://simonwillison.net/2026/Sep/8/introducing-chatgpt-images-25": {
-    "title": "Introducing ChatGPT Images 2.5",
-    "first_seen": "2026-09-09",
-    "url": "https://simonwillison.net/2026/Sep/8/introducing-chatgpt-images-25/"
-  },
-  "u:https://www.reuters.com/legal/litigation/openai-launches-new-astra-model-amid-growing-scrutiny-over-agents-safety-2026-09-03": {
-    "title": "OpenAI launches new Astra model amid growing scrutiny ...",
-    "first_seen": "2026-09-09",
-    "url": "https://www.reuters.com/legal/litigation/openai-launches-new-astra-model-amid-growing-scrutiny-over-agents-safety-2026-09-03"
-  },
-  "u:https://tech-insider.org/au/how-to-use-claude-fable-5-1-2026": {
-    "title": "How to Use Claude Fable 5.1: 12 Steps, $10/M Tokens [2026]",
-    "first_seen": "2026-09-09",
-    "url": "https://tech-insider.org/au/how-to-use-claude-fable-5-1-2026"
-  },
-  "u:https://www.pymnts.com/news/artificial-intelligence/2026/picpay-launches-anthropic-claude-integration-for-banking-inquiries": {
-    "title": "PicPay Launches Anthropic Claude Integration for Banking Inquiries",
-    "first_seen": "2026-09-09",
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/picpay-launches-anthropic-claude-integration-for-banking-inquiries"
-  },
-  "u:https://www.xpeng.com/news/01a080371029a057bc8e8a02a2c6012b": {
-    "title": "XPENG IRON Humanoid Robot Now Walks Off the Production Line",
-    "first_seen": "2026-09-09",
-    "url": "https://www.xpeng.com/news/01a080371029a057bc8e8a02a2c6012b"
-  },
-  "u:https://en.prnasia.com/releases/global/iron-the-world-s-first-advanced-general-purpose-humanoid-robot-walks-off-the-production-lines-as-xpeng-s-humanoid-robot-manufacturing-facility-is-officially-commissioned-546885.shtml": {
-    "title": "IRON, the World's First Advanced General-Purpose Humanoid Robot, Walks off the Production Lines as XPENG's Humanoid Robot Manufacturing Facility Is Officially Commissioned - PR Newswire APAC",
-    "first_seen": "2026-09-09",
-    "url": "https://en.prnasia.com/releases/global/iron-the-world-s-first-advanced-general-purpose-humanoid-robot-walks-off-the-production-lines-as-xpeng-s-humanoid-robot-manufacturing-facility-is-officially-commissioned-546885.shtml"
-  },
-  "u:https://cnevpost.com/2026/09/08/xpeng-opens-iron-humanoid-robot-production-line": {
-    "title": "Xpeng opens Iron humanoid robot production line, paving ...",
-    "first_seen": "2026-09-09",
-    "url": "https://cnevpost.com/2026/09/08/xpeng-opens-iron-humanoid-robot-production-line"
-  },
-  "u:https://www.calcalistech.com/ctechnews/article/8p5z2xzcw": {
-    "title": "Nvidia is no longer just an AI chip company. It is financing the revolution it built",
-    "first_seen": "2026-09-09",
-    "url": "https://www.calcalistech.com/ctechnews/article/8p5z2xzcw"
-  },
-  "u:https://abc7ny.com/story/nvidia-is-buying-ai-startup-hugging-face-was-hacked-openai-models-13-billion/19784608": {
-    "title": "Nvidia is buying AI startup that was hacked by OpenAI models for ...",
-    "first_seen": "2026-09-09",
-    "url": "https://abc7ny.com/story/nvidia-is-buying-ai-startup-hugging-face-was-hacked-openai-models-13-billion/19784608"
-  },
-  "u:https://finance.yahoo.com/markets/article/nvidia-stock-moves-closer-to-all-time-high-193309793.html": {
-    "title": "Nvidia stock moves closer to all-time high",
-    "first_seen": "2026-09-09",
-    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-moves-closer-to-all-time-high-193309793.html"
-  },
-  "u:https://finance.yahoo.com/technology/ai/articles/cloudflare-expands-support-ai-coding-200000938.html": {
-    "title": "Cloudflare Expands Support for AI Coding Agents ...",
-    "first_seen": "2026-09-09",
-    "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-expands-support-ai-coding-200000938.html"
-  },
   "u:https://doi.org/10.1038/s41467-026-77422-2": {
     "title": "Harvesting environmental circadian oscillations for energy autonomy of soft robots",
     "first_seen": "2026-09-10",
@@ -35973,5 +35848,295 @@
     "title": "Which Are the Major AI Coding Agents? A Thorough Explanation of the Differences and How to Choose Among 8 Products [December 2026 Edition]｜kazu@生成AI×教育 / 谷 一徳 | AI Academy創業 / AI顧問",
     "first_seen": "2026-12-08",
     "url": "https://note.com/kazu_t/n/ne43dfd530090?hl=en"
+  },
+  "u:https://doi.org/10.1007/s11704-025-51382-0": {
+    "title": "GraphInstruct: empowering large language models with graph understanding and reasoning capability",
+    "first_seen": "2026-12-09",
+    "url": "https://doi.org/10.1007/s11704-025-51382-0"
+  },
+  "u:https://doi.org/10.51583/ijltemas.2026.151100062": {
+    "title": "Hallucination Detection and Mitigations in Large Language Models",
+    "first_seen": "2026-12-09",
+    "url": "https://doi.org/10.51583/ijltemas.2026.151100062"
+  },
+  "u:https://doi.org/10.1007/978-981-92-6765-1_35": {
+    "title": "FlowSplat: An Instance-Level Motion-Residual Fusion Method for Robust 3D Gaussian Splatting on UAV Imagery",
+    "first_seen": "2026-12-09",
+    "url": "https://doi.org/10.1007/978-981-92-6765-1_35"
+  },
+  "u:https://doi.org/10.1007/978-981-92-8964-6_22": {
+    "title": "ELI-GS: Event-Conditioned Latent Integration for Motion-Deblurred Gaussian Splatting",
+    "first_seen": "2026-12-09",
+    "url": "https://doi.org/10.1007/978-981-92-8964-6_22"
+  },
+  "u:https://doi.org/10.1080/01621459.2026.2767170": {
+    "title": "Stochastic Runge-Kutta Methods: Provable Acceleration of Diffusion Models",
+    "first_seen": "2026-12-09",
+    "url": "https://doi.org/10.1080/01621459.2026.2767170"
+  },
+  "u:https://huggingface.co/papers/2612.11322": {
+    "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11322"
+  },
+  "u:https://huggingface.co/papers/2612.09310": {
+    "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.09310"
+  },
+  "u:https://huggingface.co/papers/2612.06285": {
+    "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.06285"
+  },
+  "u:https://huggingface.co/papers/2612.12298": {
+    "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.12298"
+  },
+  "u:https://huggingface.co/papers/2612.13205": {
+    "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.13205"
+  },
+  "u:https://huggingface.co/papers/2612.11651": {
+    "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11651"
+  },
+  "u:https://huggingface.co/papers/2612.13303": {
+    "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.13303"
+  },
+  "u:https://huggingface.co/papers/2612.13504": {
+    "title": "What Memory Do World Models Need?",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.13504"
+  },
+  "u:https://huggingface.co/papers/2612.11172": {
+    "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11172"
+  },
+  "u:https://huggingface.co/papers/2612.13428": {
+    "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.13428"
+  },
+  "u:https://huggingface.co/papers/2612.10420": {
+    "title": "AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.10420"
+  },
+  "u:https://huggingface.co/papers/2612.09934": {
+    "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.09934"
+  },
+  "u:https://huggingface.co/papers/2612.13005": {
+    "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.13005"
+  },
+  "u:https://huggingface.co/papers/2612.13675": {
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.13675"
+  },
+  "u:https://huggingface.co/papers/2612.09674": {
+    "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.09674"
+  },
+  "u:https://huggingface.co/papers/2612.13637": {
+    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.13637"
+  },
+  "u:https://huggingface.co/papers/2612.12434": {
+    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.12434"
+  },
+  "u:https://huggingface.co/papers/2612.09718": {
+    "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.09718"
+  },
+  "u:https://huggingface.co/papers/2612.13700": {
+    "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.13700"
+  },
+  "u:https://huggingface.co/papers/2612.11567": {
+    "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11567"
+  },
+  "u:https://huggingface.co/papers/2612.13684": {
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.13684"
+  },
+  "u:https://huggingface.co/papers/2612.12838": {
+    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.12838"
+  },
+  "u:https://huggingface.co/papers/2612.10316": {
+    "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.10316"
+  },
+  "u:https://huggingface.co/papers/2612.12517": {
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.12517"
+  },
+  "u:https://huggingface.co/papers/2612.11880": {
+    "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11880"
+  },
+  "u:https://huggingface.co/papers/2612.11717": {
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11717"
+  },
+  "u:https://huggingface.co/papers/2612.11333": {
+    "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11333"
+  },
+  "u:https://huggingface.co/papers/2612.09708": {
+    "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.09708"
+  },
+  "u:https://huggingface.co/papers/2612.11712": {
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11712"
+  },
+  "u:https://huggingface.co/papers/2612.11154": {
+    "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11154"
+  },
+  "u:https://huggingface.co/papers/2612.11710": {
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11710"
+  },
+  "u:https://huggingface.co/papers/2612.11715": {
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/papers/2612.11715"
+  },
+  "u:https://github.com/ruvnet/ruflo": {
+    "title": "ruvnet/ruflo",
+    "first_seen": "2026-12-09",
+    "url": "https://github.com/ruvnet/ruflo"
+  },
+  "u:https://github.com/elastic/elasticsearch": {
+    "title": "elastic/elasticsearch",
+    "first_seen": "2026-12-09",
+    "url": "https://github.com/elastic/elasticsearch"
+  },
+  "u:https://openai.com/index/vulnerability-response-with-ai": {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "first_seen": "2026-12-09",
+    "url": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  "u:https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "first_seen": "2026-12-09",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+  },
+  "u:https://openai.com/index/millennium-expands-openai-access": {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "first_seen": "2026-12-09",
+    "url": "https://openai.com/index/millennium-expands-openai-access"
+  },
+  "u:https://huggingface.co/blog/allenai/specter3": {
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "first_seen": "2026-12-09",
+    "url": "https://huggingface.co/blog/allenai/specter3"
+  },
+  "u:https://simonwillison.net/2026/Dec/8/anthropic": {
+    "title": "Quoting Anthropic",
+    "first_seen": "2026-12-09",
+    "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+  },
+  "u:https://openai.com/safety-alignment/update-aware-reasoning": {
+    "title": "Update-aware reasoning in an internal OpenAI model | OpenAI",
+    "first_seen": "2026-12-09",
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning"
+  },
+  "u:https://devops.com/openai-spacex-strike-deal-to-keep-gpt-6-models-on-rebranded-grok-build-coding-platform": {
+    "title": "OpenAI, SpaceX Strike Deal to Keep GPT-6 Models on Rebranded Grok Build Coding Platform | DevOps.com",
+    "first_seen": "2026-12-09",
+    "url": "https://devops.com/openai-spacex-strike-deal-to-keep-gpt-6-models-on-rebranded-grok-build-coding-platform"
+  },
+  "u:https://x.com/OpenAI/status/2128275305320399293": {
+    "title": "OpenAI on X: \"Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement tha…\"",
+    "first_seen": "2026-12-09",
+    "url": "https://x.com/OpenAI/status/2128275305320399293"
+  },
+  "u:https://www.bbc.com/news/articles/cmg46px4gee7o": {
+    "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "first_seen": "2026-12-09",
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+  },
+  "u:https://www.anthropic.com/research/social-science-rct": {
+    "title": "Can coding agents accelerate social science?",
+    "first_seen": "2026-12-09",
+    "url": "https://www.anthropic.com/research/social-science-rct"
+  },
+  "u:https://thenewstack.io/anthropic-claude-harness-audit": {
+    "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests - The New Stack",
+    "first_seen": "2026-12-09",
+    "url": "https://thenewstack.io/anthropic-claude-harness-audit"
+  },
+  "u:https://tech.yahoo.com/ai/meta-ai/articles/world-tallest-china-unveils-6-184757661.html": {
+    "title": "World’s tallest: China unveils 6-foot-9 full-size humanoid robot",
+    "first_seen": "2026-12-09",
+    "url": "https://tech.yahoo.com/ai/meta-ai/articles/world-tallest-china-unveils-6-184757661.html"
+  },
+  "u:https://autonews.gasgoo.com/articles/news/chengdu-built-full-size-humanoid-robot-debuts-with-over-50-kg-payload-2130557555285614592": {
+    "title": "Chengdu-Built Full-Size Humanoid Robot Debuts With Over 50 kg Payload | Gasgoo",
+    "first_seen": "2026-12-09",
+    "url": "https://autonews.gasgoo.com/articles/news/chengdu-built-full-size-humanoid-robot-debuts-with-over-50-kg-payload-2130557555285614592"
+  },
+  "u:https://www.facebook.com/TELEGRAPH.CO.UK/videos/humanoid-military-robots-were-put-on-display-for-the-first-time-at-the-zhuhai-ai/29996905723235932": {
+    "title": "The Telegraph on Facebook: \"Humanoid military robots were put on display for the first time at the Zhuhai air show in China. The…\"",
+    "first_seen": "2026-12-09",
+    "url": "https://www.facebook.com/TELEGRAPH.CO.UK/videos/humanoid-military-robots-were-put-on-display-for-the-first-time-at-the-zhuhai-ai/29996905723235932"
+  },
+  "u:https://blogs.nvidia.com/blog/neurips-open-models-research": {
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields | NVIDIA Blog",
+    "first_seen": "2026-12-09",
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research"
+  },
+  "u:https://www.newsweek.com/trump-initially-demanded-50-of-nvidias-china-chip-sales-ceo-says-12796720": {
+    "title": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says - Newsweek",
+    "first_seen": "2026-12-09",
+    "url": "https://www.newsweek.com/trump-initially-demanded-50-of-nvidias-china-chip-sales-ceo-says-12796720"
+  },
+  "u:https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent": {
+    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+    "first_seen": "2026-12-09",
+    "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent"
+  },
+  "u:https://www.neoteo.com/en/ai-personal-agents-what-dots-reported-launch-means": {
+    "title": "AI personal agents: what Dots’ reported launch means | NeoTeo",
+    "first_seen": "2026-12-09",
+    "url": "https://www.neoteo.com/en/ai-personal-agents-what-dots-reported-launch-means"
+  },
+  "u:https://www.techtarget.com/news/autonomous-ai-coding-agents-demand-a-new-security-strategy/876252": {
+    "title": "Autonomous AI coding agents demand a new security strategy | TechTarget",
+    "first_seen": "2026-12-09",
+    "url": "https://www.techtarget.com/news/autonomous-ai-coding-agents-demand-a-new-security-strategy/876252"
   }
 }
