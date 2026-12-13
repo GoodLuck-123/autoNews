@@ -1,69 +1,4 @@
 {
-  "u:https://github.com/asgeirtj/system_prompts_leaks": {
-    "title": "asgeirtj/system_prompts_leaks",
-    "first_seen": "2026-09-13",
-    "url": "https://github.com/asgeirtj/system_prompts_leaks"
-  },
-  "u:https://github.com/Sonarr/Sonarr": {
-    "title": "Sonarr/Sonarr",
-    "first_seen": "2026-09-13",
-    "url": "https://github.com/Sonarr/Sonarr"
-  },
-  "u:https://github.com/yuliskov/SmartTube": {
-    "title": "yuliskov/SmartTube",
-    "first_seen": "2026-09-13",
-    "url": "https://github.com/yuliskov/SmartTube"
-  },
-  "u:https://github.com/armory3d/armorpaint": {
-    "title": "armory3d/armorpaint",
-    "first_seen": "2026-09-13",
-    "url": "https://github.com/armory3d/armorpaint"
-  },
-  "u:https://github.com/SnailSploit/Claude-Red": {
-    "title": "SnailSploit/Claude-Red",
-    "first_seen": "2026-09-13",
-    "url": "https://github.com/SnailSploit/Claude-Red"
-  },
-  "u:https://simonwillison.net/2026/Sep/12/astra-running-routes": {
-    "title": "Generating running routes with GPT-6 Astra and ChatGPT Work",
-    "first_seen": "2026-09-13",
-    "url": "https://simonwillison.net/2026/Sep/12/astra-running-routes/"
-  },
-  "u:https://simonwillison.net/2026/Sep/12/paul-ford": {
-    "title": "Quoting Paul Ford",
-    "first_seen": "2026-09-13",
-    "url": "https://simonwillison.net/2026/Sep/12/paul-ford/"
-  },
-  "u:https://www.foxbusiness.com/technology/nvidia-ceo-jensen-huang-declares-agi-has-arrived-after-openai-unveils-gpt-6-astra": {
-    "title": "Jensen Huang declares AGI era has arrived after OpenAI ...",
-    "first_seen": "2026-09-13",
-    "url": "https://www.foxbusiness.com/technology/nvidia-ceo-jensen-huang-declares-agi-has-arrived-after-openai-unveils-gpt-6-astra"
-  },
-  "u:https://www.cnbc.com/2026/09/10/openai-anthropic-ai-safety-slowdown-extinction.html": {
-    "title": "OpenAI, Anthropic researchers ramp up calls for slowdown amid AI ...",
-    "first_seen": "2026-09-13",
-    "url": "https://www.cnbc.com/2026/09/10/openai-anthropic-ai-safety-slowdown-extinction.html"
-  },
-  "u:https://youtu.be/_2hL9iabiEM": {
-    "title": "Chinese company releases video of humanoid robot walking off assembly line",
-    "first_seen": "2026-09-13",
-    "url": "https://youtu.be/_2hL9iabiEM?is=W7jUqF2CaCAExGGN"
-  },
-  "u:https://247wallst.com/investing/2026/09/07/nvidia-is-no-longer-just-a-chip-company-its-the-infrastructure-platform-for-all-of-ai": {
-    "title": "Nvidia Is No Longer Just a Chip Company. It’s the Infrastructure Platform for All of AI",
-    "first_seen": "2026-09-13",
-    "url": "https://247wallst.com/investing/2026/09/07/nvidia-is-no-longer-just-a-chip-company-its-the-infrastructure-platform-for-all-of-ai"
-  },
-  "u:https://www.globenewswire.com/news-release/2026/09/09/3358726/0/en/qodo-launches-the-first-agent-to-agent-code-review-and-governance.html": {
-    "title": "Qodo Launches the First Agent-to-Agent Code Review and Governance",
-    "first_seen": "2026-09-13",
-    "url": "https://www.globenewswire.com/news-release/2026/09/09/3358726/0/en/qodo-launches-the-first-agent-to-agent-code-review-and-governance.html"
-  },
-  "u:https://www.augmentcode.com/blog/beyond-ai-coding-agents-how-we-built-augments-software-factory": {
-    "title": "Beyond AI Coding Agents: How We Built Augment's Software Factory",
-    "first_seen": "2026-09-13",
-    "url": "https://www.augmentcode.com/blog/beyond-ai-coding-agents-how-we-built-augments-software-factory"
-  },
   "u:https://doi.org/10.1145/3832810.3832925": {
     "title": "MOPAR: A Model Partitioning Framework for Deep Learning Inference Services on Serverless Platforms",
     "first_seen": "2026-09-14",
@@ -37518,5 +37453,80 @@
     "title": "How to build an AI agent: start with two model calls | Requesty",
     "first_seen": "2026-12-12",
     "url": "https://www.requesty.ai/blog/how-to-build-an-ai-agent"
+  },
+  "u:https://github.com/AlexsJones/llmfit": {
+    "title": "AlexsJones/llmfit",
+    "first_seen": "2026-12-13",
+    "url": "https://github.com/AlexsJones/llmfit"
+  },
+  "u:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": {
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "first_seen": "2026-12-13",
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+  },
+  "u:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
+    "title": "datasette-auth-atproto 0.1",
+    "first_seen": "2026-12-13",
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+  },
+  "u:https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode": {
+    "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+    "first_seen": "2026-12-13",
+    "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+  },
+  "u:https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7": {
+    "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
+    "first_seen": "2026-12-13",
+    "url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7"
+  },
+  "u:https://www.anthropic.com/news/risk-report-updates": {
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "first_seen": "2026-12-13",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  "u:https://www.instagram.com/p/DguOI9st455": {
+    "title": "Capital TV on Instagram: \"Billionaire entrepreneur Elon Musk has predicted that Tesla's humanoid robot, 'Optimus', will be cap…\"",
+    "first_seen": "2026-12-13",
+    "url": "https://www.instagram.com/p/DguOI9st455"
+  },
+  "u:https://www.facebook.com/moses.worrell/posts/tesla-optimus-robothey-yall-the-future-is-closer-than-you-think-humanoid-robots-/10246167626507246": {
+    "title": "Tesla Optimus Robot 2027: Price, Features & Home Use Concept",
+    "first_seen": "2026-12-13",
+    "url": "https://www.facebook.com/moses.worrell/posts/tesla-optimus-robothey-yall-the-future-is-closer-than-you-think-humanoid-robots-/10246167626507246"
+  },
+  "u:https://tech.yahoo.com/science/articles/chinas-newest-humanoid-robot-built-134500843.html": {
+    "title": "China's Newest Humanoid Robot Is Built For The Battlefield",
+    "first_seen": "2026-12-13",
+    "url": "https://tech.yahoo.com/science/articles/chinas-newest-humanoid-robot-built-134500843.html"
+  },
+  "u:https://www.facebook.com/WIONews/posts/rubin-vs-blackwell-how-much-faster-is-nvidias-new-ai-chip/1538112138427955": {
+    "title": "'Rubin vs Blackwell': How much faster is Nvidia's new AI chip?",
+    "first_seen": "2026-12-13",
+    "url": "https://www.facebook.com/WIONews/posts/rubin-vs-blackwell-how-much-faster-is-nvidias-new-ai-chip/1538112138427955"
+  },
+  "u:https://www.instagram.com/p/Dg3cyFwD92z": {
+    "title": "Nvidia just changed how it sells AI compute, and that shift matters more ...",
+    "first_seen": "2026-12-13",
+    "url": "https://www.instagram.com/p/Dg3cyFwD92z"
+  },
+  "u:https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-micron-ai-185902721.html": {
+    "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
+    "first_seen": "2026-12-13",
+    "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-micron-ai-185902721.html"
+  },
+  "u:https://www.investors.com/news/technology/nvidia-stock-ai-chipmaker-blocks-china-access": {
+    "title": "Nvidia Stock: AI Chipmaker Blocks China Access | Investor's Business Daily",
+    "first_seen": "2026-12-13",
+    "url": "https://www.investors.com/news/technology/nvidia-stock-ai-chipmaker-blocks-china-access"
+  },
+  "u:https://finance.yahoo.com/technology/ai/articles/profound-launches-ai-coding-agent-140000524.html": {
+    "title": "Profound Launches AI Coding Agent Experience to Help Companies Win More Product Recommendations",
+    "first_seen": "2026-12-13",
+    "url": "https://finance.yahoo.com/technology/ai/articles/profound-launches-ai-coding-agent-140000524.html"
+  },
+  "u:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "first_seen": "2026-12-13",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
   }
 }
