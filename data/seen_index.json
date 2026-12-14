@@ -1,89 +1,4 @@
 {
-  "u:https://doi.org/10.1145/3832810.3832925": {
-    "title": "MOPAR: A Model Partitioning Framework for Deep Learning Inference Services on Serverless Platforms",
-    "first_seen": "2026-09-14",
-    "url": "https://doi.org/10.1145/3832810.3832925"
-  },
-  "u:https://doi.org/10.5281/zenodo.22708711": {
-    "title": "Decentralised Adapter-Based LLM Inference: A Systematic Literature Review — manuscript, curated corpus and PRISMA evidence",
-    "first_seen": "2026-09-14",
-    "url": "https://doi.org/10.5281/zenodo.22708711"
-  },
-  "u:https://doi.org/10.5281/zenodo.22702264": {
-    "title": "Decentralised Adapter-Based LLM Inference: A Systematic Literature Review — manuscript, curated corpus and PRISMA evidence",
-    "first_seen": "2026-09-14",
-    "url": "https://doi.org/10.5281/zenodo.22702264"
-  },
-  "u:https://doi.org/10.5281/zenodo.22704750": {
-    "title": "Decentralised Adapter-Based LLM Inference: A Systematic Literature Review — manuscript, curated corpus and PRISMA evidence",
-    "first_seen": "2026-09-14",
-    "url": "https://doi.org/10.5281/zenodo.22704750"
-  },
-  "u:https://doi.org/10.5281/zenodo.22703573": {
-    "title": "Decentralised Adapter-Based LLM Inference: A Systematic Literature Review — manuscript, curated corpus and PRISMA evidence",
-    "first_seen": "2026-09-14",
-    "url": "https://doi.org/10.5281/zenodo.22703573"
-  },
-  "u:https://doi.org/10.5281/zenodo.22703364": {
-    "title": "Decentralised Adapter-Based LLM Inference: A Systematic Literature Review — manuscript, curated corpus and PRISMA evidence",
-    "first_seen": "2026-09-14",
-    "url": "https://doi.org/10.5281/zenodo.22703364"
-  },
-  "u:https://huggingface.co/papers/2609.12641": {
-    "title": "Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models",
-    "first_seen": "2026-09-14",
-    "url": "https://huggingface.co/papers/2609.12641"
-  },
-  "u:https://huggingface.co/papers/2609.13146": {
-    "title": "SNAP3D: Physically Grounded 3D Parts for Assembly from a Single Image",
-    "first_seen": "2026-09-14",
-    "url": "https://huggingface.co/papers/2609.13146"
-  },
-  "u:https://huggingface.co/papers/2609.13141": {
-    "title": "SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking",
-    "first_seen": "2026-09-14",
-    "url": "https://huggingface.co/papers/2609.13141"
-  },
-  "u:https://github.com/tech-leads-club/agent-skills": {
-    "title": "tech-leads-club/agent-skills",
-    "first_seen": "2026-09-14",
-    "url": "https://github.com/tech-leads-club/agent-skills"
-  },
-  "u:https://github.com/multimodal-art-projection/YuE": {
-    "title": "multimodal-art-projection/YuE",
-    "first_seen": "2026-09-14",
-    "url": "https://github.com/multimodal-art-projection/YuE"
-  },
-  "u:https://github.com/alibaba/open-code-review": {
-    "title": "alibaba/open-code-review",
-    "first_seen": "2026-09-14",
-    "url": "https://github.com/alibaba/open-code-review"
-  },
-  "u:https://simonwillison.net/2026/Sep/14/commit-rewriter": {
-    "title": "commit-rewriter 0.1",
-    "first_seen": "2026-09-14",
-    "url": "https://simonwillison.net/2026/Sep/14/commit-rewriter/"
-  },
-  "u:https://www.axios.com/2026/09/12/anthropic-ai-threat-report-russia-iran-china": {
-    "title": "Anthropic report: 5 ways Claude was exploited for war, spying and repression",
-    "first_seen": "2026-09-14",
-    "url": "https://www.axios.com/2026/09/12/anthropic-ai-threat-report-russia-iran-china"
-  },
-  "u:https://simplywall.st/stocks/us/semiconductors/nasdaq-nvda/nvidia/news/ai-chips-today-rackspace-innovates-ai-strategy-with-nvidia-p": {
-    "title": "AI Chips Today - Rackspace Innovates AI Strategy With NVIDIA Partnership",
-    "first_seen": "2026-09-14",
-    "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-nvda/nvidia/news/ai-chips-today-rackspace-innovates-ai-strategy-with-nvidia-p"
-  },
-  "u:https://www.forbes.com/sites/karlfreund/2026/09/10/nvidia-and-d-matrix-announce-collaboration-roadmap-for-fast-inference": {
-    "title": "Nvidia And d-Matrix Announce Collaboration Roadmap For Fast Inference",
-    "first_seen": "2026-09-14",
-    "url": "https://www.forbes.com/sites/karlfreund/2026/09/10/nvidia-and-d-matrix-announce-collaboration-roadmap-for-fast-inference"
-  },
-  "u:https://finance.biggo.com/news/5b457ff7-cf39-491c-b885-1a7f6a68236e": {
-    "title": "Logitech Debuts $99.99 MX Keypad to Streamline Multi-Agent AI Coding",
-    "first_seen": "2026-09-14",
-    "url": "https://finance.biggo.com/news/5b457ff7-cf39-491c-b885-1a7f6a68236e"
-  },
   "u:https://doi.org/10.1145/3832810.3832840": {
     "title": "RPSC: Robust LLM Scheduling by Tolerating Prediction Inaccuracy and Mitigating Tail Latency",
     "first_seen": "2026-09-15",
@@ -37528,5 +37443,145 @@
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "first_seen": "2026-12-13",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
+  },
+  "u:https://doi.org/10.1145/3874555": {
+    "title": "Embodied Multimedia: When Multimedia Meets Embodied Intelligence",
+    "first_seen": "2026-12-14",
+    "url": "https://doi.org/10.1145/3874555"
+  },
+  "u:https://doi.org/10.1145/3862739.3863316": {
+    "title": "CamWorldQA: Perceptual Quality Assessment of Camera-Controlled World Video Generation",
+    "first_seen": "2026-12-14",
+    "url": "https://doi.org/10.1145/3862739.3863316"
+  },
+  "u:https://doi.org/10.58776/ijitcsa.v4i3.274": {
+    "title": "A Review of Self-Auditing Memory for Long-Horizon Tool-Using Multimodal Agents",
+    "first_seen": "2026-12-14",
+    "url": "https://doi.org/10.58776/ijitcsa.v4i3.274"
+  },
+  "u:https://doi.org/10.3389/fcomp.2026.2033860": {
+    "title": "The rise of agentic AI in cybersecurity operations and autonomous defense",
+    "first_seen": "2026-12-14",
+    "url": "https://doi.org/10.3389/fcomp.2026.2033860"
+  },
+  "u:https://huggingface.co/papers/2612.18922": {
+    "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18922"
+  },
+  "u:https://huggingface.co/papers/2612.18769": {
+    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18769"
+  },
+  "u:https://huggingface.co/papers/2612.18226": {
+    "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18226"
+  },
+  "u:https://huggingface.co/papers/2612.18943": {
+    "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18943"
+  },
+  "u:https://huggingface.co/papers/2612.17072": {
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.17072"
+  },
+  "u:https://huggingface.co/papers/2612.18631": {
+    "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18631"
+  },
+  "u:https://huggingface.co/papers/2612.18985": {
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18985"
+  },
+  "u:https://huggingface.co/papers/2612.18043": {
+    "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18043"
+  },
+  "u:https://huggingface.co/papers/2612.18627": {
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18627"
+  },
+  "u:https://huggingface.co/papers/2612.18167": {
+    "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18167"
+  },
+  "u:https://huggingface.co/papers/2612.18324": {
+    "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+    "first_seen": "2026-12-14",
+    "url": "https://huggingface.co/papers/2612.18324"
+  },
+  "u:https://github.com/heygen-com/hyperframes": {
+    "title": "heygen-com/hyperframes",
+    "first_seen": "2026-12-14",
+    "url": "https://github.com/heygen-com/hyperframes"
+  },
+  "u:https://github.com/openai/skills": {
+    "title": "openai/skills",
+    "first_seen": "2026-12-14",
+    "url": "https://github.com/openai/skills"
+  },
+  "u:https://github.com/openai/openai-cookbook": {
+    "title": "openai/openai-cookbook",
+    "first_seen": "2026-12-14",
+    "url": "https://github.com/openai/openai-cookbook"
+  },
+  "u:https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
+    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "first_seen": "2026-12-14",
+    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+  },
+  "u:https://simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "first_seen": "2026-12-14",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  },
+  "u:https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html": {
+    "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
+    "first_seen": "2026-12-14",
+    "url": "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
+  },
+  "u:https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview": {
+    "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
+    "first_seen": "2026-12-14",
+    "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview"
+  },
+  "u:https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+    "title": "Understanding the acceleration in AI capabilities",
+    "first_seen": "2026-12-14",
+    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+  },
+  "u:https://news.ycombinator.com/item": {
+    "title": "Anthropic tries to block Claude from being used to crack security systems | Hacker News",
+    "first_seen": "2026-12-14",
+    "url": "https://news.ycombinator.com/item?id=50825328"
+  },
+  "u:https://medium.com/skillstuff/nvidia-wants-to-rent-ai-chips-instead-of-selling-them-who-pays-when-they-lose-value-73cd7ebd3ddf": {
+    "title": "Medium",
+    "first_seen": "2026-12-14",
+    "url": "https://medium.com/skillstuff/nvidia-wants-to-rent-ai-chips-instead-of-selling-them-who-pays-when-they-lose-value-73cd7ebd3ddf"
+  },
+  "u:https://www.actuia.com/en/news/why-the-ai-industry-runs-on-nvidias-chips": {
+    "title": "Why the AI industry runs on Nvidia's chips — ActuIA",
+    "first_seen": "2026-12-14",
+    "url": "https://www.actuia.com/en/news/why-the-ai-industry-runs-on-nvidias-chips"
+  },
+  "u:https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin": {
+    "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin | Tom's Hardware",
+    "first_seen": "2026-12-14",
+    "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
+  },
+  "u:https://docs.grok.com/build/agents-window/help/ai-features/coding-agents": {
+    "title": "What are coding agents? | SpaceXSI Docs",
+    "first_seen": "2026-12-14",
+    "url": "https://docs.grok.com/build/agents-window/help/ai-features/coding-agents"
   }
 }
