@@ -1,199 +1,4 @@
 {
-  "u:https://doi.org/10.1111/tops.70081": {
-    "title": "Goal‐Directed Latent Variable Inference: A Unified Active Inference Framework for Embodied Intelligence in Continuous Spatiotemporal Domains",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.1111/tops.70081"
-  },
-  "u:https://doi.org/10.1007/978-3-032-38470-6_30": {
-    "title": "SurgVLA-Bench: Towards Evaluating Vision-Language-Action Models for Laparoscopic Surgical Robotics",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.1007/978-3-032-38470-6_30"
-  },
-  "u:https://openalex.org/W7169638532": {
-    "title": "Philosophy of Artificial Intelligence: From Turing to Large Language Models",
-    "first_seen": "2026-09-26",
-    "url": "https://openalex.org/W7169638532"
-  },
-  "u:https://doi.org/10.1007/978-3-032-38236-8_43": {
-    "title": "SAW: Toward a Surgical Action World Model via Controllable and Scalable Video Generation",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.1007/978-3-032-38236-8_43"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.28466": {
-    "title": "The Past Frames the Future: Memory for Autoregressive Video Generation",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.48550/arxiv.2609.28466"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.27455": {
-    "title": "Latent evolving World Action Model",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.48550/arxiv.2609.27455"
-  },
-  "u:https://doi.org/10.1007/978-3-032-38236-8_50": {
-    "title": "SWoMo: Neuro-Symbolic World Model for Cataract Surgery Simulation",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.1007/978-3-032-38236-8_50"
-  },
-  "u:https://doi.org/10.3389/fcomp.2026.1966725": {
-    "title": "Cryptographically verifiable authorization for autonomous AI agents: a falsifiable hypothesis and proof of concept",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.3389/fcomp.2026.1966725"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.27306": {
-    "title": "Discrete Diffusion Models via Evolving Variational Autoregressive Networks",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.48550/arxiv.2609.27306"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.28371": {
-    "title": "Memory-Conditioned Diffusion Model for Generalized Langevin Dynamics",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.48550/arxiv.2609.28371"
-  },
-  "u:https://doi.org/10.48550/arxiv.2609.27746": {
-    "title": "The KV Cache Working Set: Online Capacity Planning for LLM Inference Systems",
-    "first_seen": "2026-09-26",
-    "url": "https://doi.org/10.48550/arxiv.2609.27746"
-  },
-  "u:https://huggingface.co/papers/2609.28603": {
-    "title": "Learning to Discover Interesting Mathematics",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.28603"
-  },
-  "u:https://huggingface.co/papers/2609.29028": {
-    "title": "RGBD20K: A Large-Scale Benchmark for RGB-D Semantic Segmentation",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.29028"
-  },
-  "u:https://huggingface.co/papers/2609.29816": {
-    "title": "AV-GRPO: Modality-Anchored Decoupling Diffusion Reinforcement Learning for Joint Audio-Video Generation",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.29816"
-  },
-  "u:https://huggingface.co/papers/2609.29845": {
-    "title": "Your Transformer Can Hold Two Thoughts at Once: Evidence of Linear Superposition in LLMs",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.29845"
-  },
-  "u:https://huggingface.co/papers/2609.29429": {
-    "title": "Just Ask Jev: Reinforcement Learning for Calibrated Decisions as a Zero-Shot Detector of AI Alignment Failures",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.29429"
-  },
-  "u:https://huggingface.co/papers/2609.30233": {
-    "title": "Coding Agents for Generalized Task and Motion Planning Problems",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.30233"
-  },
-  "u:https://huggingface.co/papers/2609.28811": {
-    "title": "DeltaWAM: Delta World Action Models for Bimanual Manipulation",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.28811"
-  },
-  "u:https://huggingface.co/papers/2609.29421": {
-    "title": "Rufus-Air: An Open LLM Post-Training Recipe",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.29421"
-  },
-  "u:https://huggingface.co/papers/2609.29444": {
-    "title": "IterSynth: Rethinking Deep Search Agents via Role-Decoupled Iterative Synthesis",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.29444"
-  },
-  "u:https://huggingface.co/papers/2609.28923": {
-    "title": "ViRDM: Taming Representation Distribution Matching for Few-Step Causal Video Generation",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.28923"
-  },
-  "u:https://huggingface.co/papers/2609.29837": {
-    "title": "PUBG Ally: A Conversational Embodied Agent as an AI Teammate",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.29837"
-  },
-  "u:https://huggingface.co/papers/2609.29964": {
-    "title": "World Action Agent: Harnessing VLMs for Robot Manipulation via World Action Rehearsal",
-    "first_seen": "2026-09-26",
-    "url": "https://huggingface.co/papers/2609.29964"
-  },
-  "u:https://github.com/shy3130/tick-stock-panel": {
-    "title": "shy3130/tick-stock-panel",
-    "first_seen": "2026-09-26",
-    "url": "https://github.com/shy3130/tick-stock-panel"
-  },
-  "u:https://openai.com/index/proaction": {
-    "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
-    "first_seen": "2026-09-26",
-    "url": "https://openai.com/index/proaction"
-  },
-  "u:https://simonwillison.net/2026/Sep/25/john-gruber": {
-    "title": "Quoting John Gruber",
-    "first_seen": "2026-09-26",
-    "url": "https://simonwillison.net/2026/Sep/25/john-gruber/"
-  },
-  "u:https://simonwillison.net/2026/Sep/24/harder": {
-    "title": "Note on 24th September 2026",
-    "first_seen": "2026-09-26",
-    "url": "https://simonwillison.net/2026/Sep/24/harder/"
-  },
-  "u:https://gizmodo.com/openai-may-announce-new-security-model-gpt-6-cyber-within-days-2000817143": {
-    "title": "OpenAI May Announce New Security Model, GPT-6 Cyber, Within Days",
-    "first_seen": "2026-09-26",
-    "url": "https://gizmodo.com/openai-may-announce-new-security-model-gpt-6-cyber-within-days-2000817143"
-  },
-  "u:https://tech.co/news/openai-anthropic-cheaper-ai-models": {
-    "title": "OpenAI and Anthropic Release Cheaper AI Models",
-    "first_seen": "2026-09-26",
-    "url": "https://tech.co/news/openai-anthropic-cheaper-ai-models"
-  },
-  "u:https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks": {
-    "title": "Boston Dynamics Opens Robotics Metaplant Application Center to Train Humanoid Robots for Manufacturing Tasks",
-    "first_seen": "2026-09-26",
-    "url": "https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks"
-  },
-  "u:https://eu.36kr.com/en/p/3990939461630984": {
-    "title": "Barclays Unveils 3 Major Controversies of Humanoid Robots: Large-Scale Deployment Timeline, Sharp Computing Power Surge & Whether Humanoid Form Is a Necessary Design",
-    "first_seen": "2026-09-26",
-    "url": "https://eu.36kr.com/en/p/3990939461630984"
-  },
-  "u:https://english.kyodonews.net/articles/-/85873": {
-    "title": "JAPAN BIZ: Labor-scarce Japan counts on AI-powered robots in broad industries",
-    "first_seen": "2026-09-26",
-    "url": "https://english.kyodonews.net/articles/-/85873"
-  },
-  "u:https://www.sdcexec.com/warehousing/robotics/news/22974601/tutor-tutor-launches-automated-humanoid-robots-for-warehouses": {
-    "title": "Tutor Launches Automated Humanoid Robots for Warehouses",
-    "first_seen": "2026-09-26",
-    "url": "https://www.sdcexec.com/warehousing/robotics/news/22974601/tutor-tutor-launches-automated-humanoid-robots-for-warehouses"
-  },
-  "u:https://simplywall.st/stocks/us/semiconductors/nasdaq-nvda/nvidia/news/ai-chips-today-einride-nvidia-team-up-for-autonomous-truck-e": {
-    "title": "AI Chips Today - Einride NVIDIA Team Up for Autonomous Truck Expansion - Simply Wall St News",
-    "first_seen": "2026-09-26",
-    "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-nvda/nvidia/news/ai-chips-today-einride-nvidia-team-up-for-autonomous-truck-e"
-  },
-  "u:https://www.techrepublic.com/article/news-nvidia-vera-rubin-nvl72-agentic-ai-throughput": {
-    "title": "Nvidia Vera Rubin NVL72 Boosts Agentic AI Throughput by 30x",
-    "first_seen": "2026-09-26",
-    "url": "https://www.techrepublic.com/article/news-nvidia-vera-rubin-nvl72-agentic-ai-throughput"
-  },
-  "u:https://www.ans.org/news/article-7774/inl-teams-with-nvidia-in-prometheus-project-to-accelerate-nuclear-deployment": {
-    "title": "INL teams with Nvidia in Prometheus project to accelerate ...",
-    "first_seen": "2026-09-26",
-    "url": "https://www.ans.org/news/article-7774/inl-teams-with-nvidia-in-prometheus-project-to-accelerate-nuclear-deployment"
-  },
-  "u:https://cybermagazine.com/news/how-z-ais-coding-agent-uploaded-user-data-without-consent": {
-    "title": "How Z.ai's Coding Agent Uploaded User Data Without Consent",
-    "first_seen": "2026-09-26",
-    "url": "https://cybermagazine.com/news/how-z-ais-coding-agent-uploaded-user-data-without-consent"
-  },
-  "u:https://thenewstack.io/ai-agent-context-boundary": {
-    "title": "AI coding agents need a secrets-safe context boundary",
-    "first_seen": "2026-09-26",
-    "url": "https://thenewstack.io/ai-agent-context-boundary"
-  },
-  "u:https://aws.amazon.com/blogs/machine-learning/use-open-weight-models-as-your-ai-coding-agent-with-amazon-bedrock": {
-    "title": "Use open weight models as your AI coding agent with Amazon Bedrock",
-    "first_seen": "2026-09-26",
-    "url": "https://aws.amazon.com/blogs/machine-learning/use-open-weight-models-as-your-ai-coding-agent-with-amazon-bedrock"
-  },
   "u:https://github.com/tensorflow/tensorflow": {
     "title": "tensorflow/tensorflow",
     "first_seen": "2026-09-27",
@@ -38513,5 +38318,805 @@
     "title": "Gabriel ~ Silver.dev on X: \"Selling coffee helped @thdxr launch an AI coding agent. Terminal lets developers order coffee from t…\"",
     "first_seen": "2026-12-25",
     "url": "https://x.com/Conanbatt/status/2135415658431328423"
+  },
+  "u:https://arxiv.org/abs/2612.41457v1": {
+    "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41457v1"
+  },
+  "u:https://arxiv.org/abs/2612.41456v1": {
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41456v1"
+  },
+  "u:https://arxiv.org/abs/2612.41455v1": {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41455v1"
+  },
+  "u:https://arxiv.org/abs/2612.41454v1": {
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41454v1"
+  },
+  "u:https://arxiv.org/abs/2612.41453v1": {
+    "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41453v1"
+  },
+  "u:https://arxiv.org/abs/2612.41449v1": {
+    "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41449v1"
+  },
+  "u:https://arxiv.org/abs/2612.41448v1": {
+    "title": "Motion World Models for Robot Control",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41448v1"
+  },
+  "u:https://arxiv.org/abs/2612.41447v1": {
+    "title": "Strongly Language-Centric Causal World Models",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41447v1"
+  },
+  "u:https://arxiv.org/abs/2612.41443v1": {
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41443v1"
+  },
+  "u:https://arxiv.org/abs/2612.41441v1": {
+    "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41441v1"
+  },
+  "u:https://arxiv.org/abs/2612.41439v1": {
+    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41439v1"
+  },
+  "u:https://arxiv.org/abs/2612.41437v1": {
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41437v1"
+  },
+  "u:https://arxiv.org/abs/2612.41435v1": {
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41435v1"
+  },
+  "u:https://arxiv.org/abs/2612.41434v1": {
+    "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41434v1"
+  },
+  "u:https://arxiv.org/abs/2612.41432v1": {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41432v1"
+  },
+  "u:https://arxiv.org/abs/2612.41428v1": {
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41428v1"
+  },
+  "u:https://arxiv.org/abs/2612.41423v1": {
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41423v1"
+  },
+  "u:https://arxiv.org/abs/2612.41421v1": {
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41421v1"
+  },
+  "u:https://arxiv.org/abs/2612.41416v1": {
+    "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41416v1"
+  },
+  "u:https://arxiv.org/abs/2612.41410v1": {
+    "title": "GeoPlan: Geometric Foundation Model as a Planner",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41410v1"
+  },
+  "u:https://arxiv.org/abs/2612.41409v1": {
+    "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41409v1"
+  },
+  "u:https://arxiv.org/abs/2612.41406v1": {
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41406v1"
+  },
+  "u:https://arxiv.org/abs/2612.41405v1": {
+    "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41405v1"
+  },
+  "u:https://arxiv.org/abs/2612.41404v1": {
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41404v1"
+  },
+  "u:https://arxiv.org/abs/2612.41397v1": {
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41397v1"
+  },
+  "u:https://arxiv.org/abs/2612.41394v1": {
+    "title": "Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41394v1"
+  },
+  "u:https://arxiv.org/abs/2612.41392v1": {
+    "title": "Waterproof River: An AI Tutor for Waterproof",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41392v1"
+  },
+  "u:https://arxiv.org/abs/2612.41372v1": {
+    "title": "Disease Foundation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41372v1"
+  },
+  "u:https://arxiv.org/abs/2612.41368v1": {
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41368v1"
+  },
+  "u:https://arxiv.org/abs/2612.41358v1": {
+    "title": "Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41358v1"
+  },
+  "u:https://arxiv.org/abs/2612.41351v1": {
+    "title": "Allo3DLM: Video-Free Motion Captioning in the Context of Environment",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41351v1"
+  },
+  "u:https://arxiv.org/abs/2612.41344v1": {
+    "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41344v1"
+  },
+  "u:https://arxiv.org/abs/2612.41338v1": {
+    "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41338v1"
+  },
+  "u:https://arxiv.org/abs/2612.41334v1": {
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41334v1"
+  },
+  "u:https://arxiv.org/abs/2612.41332v1": {
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41332v1"
+  },
+  "u:https://arxiv.org/abs/2612.41331v1": {
+    "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41331v1"
+  },
+  "u:https://arxiv.org/abs/2612.41318v1": {
+    "title": "A Progressively Compensated Linear Indexer for Sparse Attention",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41318v1"
+  },
+  "u:https://arxiv.org/abs/2612.41317v1": {
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41317v1"
+  },
+  "u:https://arxiv.org/abs/2612.41316v1": {
+    "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41316v1"
+  },
+  "u:https://arxiv.org/abs/2612.41311v1": {
+    "title": "PHYSCAST: Accurate and Efficient Neural Simulation for Rigid Bodies",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41311v1"
+  },
+  "u:https://arxiv.org/abs/2612.41307v1": {
+    "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41307v1"
+  },
+  "u:https://arxiv.org/abs/2612.41306v1": {
+    "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41306v1"
+  },
+  "u:https://arxiv.org/abs/2612.41301v1": {
+    "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41301v1"
+  },
+  "u:https://arxiv.org/abs/2612.41298v1": {
+    "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41298v1"
+  },
+  "u:https://arxiv.org/abs/2612.41297v1": {
+    "title": "A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41297v1"
+  },
+  "u:https://arxiv.org/abs/2612.41293v1": {
+    "title": "WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41293v1"
+  },
+  "u:https://arxiv.org/abs/2612.41292v1": {
+    "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41292v1"
+  },
+  "u:https://arxiv.org/abs/2612.41291v1": {
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41291v1"
+  },
+  "u:https://arxiv.org/abs/2612.41284v1": {
+    "title": "AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41284v1"
+  },
+  "u:https://arxiv.org/abs/2612.41283v1": {
+    "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41283v1"
+  },
+  "u:https://arxiv.org/abs/2612.41278v1": {
+    "title": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41278v1"
+  },
+  "u:https://arxiv.org/abs/2612.41276v1": {
+    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41276v1"
+  },
+  "u:https://arxiv.org/abs/2612.41273v1": {
+    "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41273v1"
+  },
+  "u:https://arxiv.org/abs/2612.41272v1": {
+    "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41272v1"
+  },
+  "u:https://arxiv.org/abs/2612.41268v1": {
+    "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41268v1"
+  },
+  "u:https://arxiv.org/abs/2612.41259v1": {
+    "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41259v1"
+  },
+  "u:https://arxiv.org/abs/2612.41253v1": {
+    "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41253v1"
+  },
+  "u:https://arxiv.org/abs/2612.41252v1": {
+    "title": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41252v1"
+  },
+  "u:https://arxiv.org/abs/2612.41247v1": {
+    "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41247v1"
+  },
+  "u:https://arxiv.org/abs/2612.41246v1": {
+    "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41246v1"
+  },
+  "u:https://arxiv.org/abs/2612.41245v1": {
+    "title": "Reversing the Matthew Split in KV Retention",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41245v1"
+  },
+  "u:https://arxiv.org/abs/2612.41243v1": {
+    "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41243v1"
+  },
+  "u:https://arxiv.org/abs/2612.41241v1": {
+    "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41241v1"
+  },
+  "u:https://arxiv.org/abs/2612.41238v1": {
+    "title": "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41238v1"
+  },
+  "u:https://arxiv.org/abs/2612.41229v1": {
+    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41229v1"
+  },
+  "u:https://arxiv.org/abs/2612.41227v1": {
+    "title": "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41227v1"
+  },
+  "u:https://arxiv.org/abs/2612.41219v1": {
+    "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41219v1"
+  },
+  "u:https://arxiv.org/abs/2612.41213v1": {
+    "title": "PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41213v1"
+  },
+  "u:https://arxiv.org/abs/2612.41209v1": {
+    "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41209v1"
+  },
+  "u:https://arxiv.org/abs/2612.41200v1": {
+    "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41200v1"
+  },
+  "u:https://arxiv.org/abs/2612.41198v1": {
+    "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41198v1"
+  },
+  "u:https://arxiv.org/abs/2612.41193v1": {
+    "title": "EcoVideo++: Characterizing and Exploiting Tri-dimensional Capability Boundaries for Collaborative Video Diffusion",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41193v1"
+  },
+  "u:https://arxiv.org/abs/2612.41192v1": {
+    "title": "One-shot contact-rich manipulation via keypoint-anchored retargeting",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41192v1"
+  },
+  "u:https://arxiv.org/abs/2612.41191v1": {
+    "title": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41191v1"
+  },
+  "u:https://arxiv.org/abs/2612.41181v1": {
+    "title": "When Should Robot-Use Agents Forget?",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41181v1"
+  },
+  "u:https://arxiv.org/abs/2612.41174v1": {
+    "title": "Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41174v1"
+  },
+  "u:https://arxiv.org/abs/2612.41171v1": {
+    "title": "$S^2$-POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41171v1"
+  },
+  "u:https://arxiv.org/abs/2612.41170v1": {
+    "title": "Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41170v1"
+  },
+  "u:https://arxiv.org/abs/2612.41160v1": {
+    "title": "Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41160v1"
+  },
+  "u:https://arxiv.org/abs/2612.41157v1": {
+    "title": "SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable Student Orientation Prediction",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41157v1"
+  },
+  "u:https://arxiv.org/abs/2612.41156v1": {
+    "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41156v1"
+  },
+  "u:https://arxiv.org/abs/2612.41154v1": {
+    "title": "GeoMo: Geometry Is Enough for Camera-Motion Recognition",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41154v1"
+  },
+  "u:https://arxiv.org/abs/2612.41145v1": {
+    "title": "H&E Meets IHC: A Registered Breast Cancer Dataset and Correspondence-Guided Multi-Stain Learning",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41145v1"
+  },
+  "u:https://arxiv.org/abs/2612.41143v1": {
+    "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41143v1"
+  },
+  "u:https://arxiv.org/abs/2612.41140v1": {
+    "title": "Contextualized Hypotheses for Real-Time Online Video Anomaly Detection",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41140v1"
+  },
+  "u:https://arxiv.org/abs/2612.41138v1": {
+    "title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41138v1"
+  },
+  "u:https://arxiv.org/abs/2612.41139v1": {
+    "title": "Deslopper",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41139v1"
+  },
+  "u:https://arxiv.org/abs/2612.41137v1": {
+    "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41137v1"
+  },
+  "u:https://arxiv.org/abs/2612.41132v1": {
+    "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41132v1"
+  },
+  "u:https://arxiv.org/abs/2612.41131v1": {
+    "title": "How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41131v1"
+  },
+  "u:https://arxiv.org/abs/2612.41130v1": {
+    "title": "FORA: Allocating Gaussians Across Time for Feed-Forward Driving Scene Reconstruction",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41130v1"
+  },
+  "u:https://arxiv.org/abs/2612.41128v1": {
+    "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41128v1"
+  },
+  "u:https://arxiv.org/abs/2612.41124v1": {
+    "title": "Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41124v1"
+  },
+  "u:https://arxiv.org/abs/2612.41122v1": {
+    "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41122v1"
+  },
+  "u:https://arxiv.org/abs/2612.41119v1": {
+    "title": "Post-hoc Pareto selection of trees for fairness-aware random forests",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41119v1"
+  },
+  "u:https://arxiv.org/abs/2612.41104v1": {
+    "title": "Cohomology-Aware Randomized Trial Spaces for Structure-Preserving PDE Approximation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41104v1"
+  },
+  "u:https://arxiv.org/abs/2612.41084v1": {
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41084v1"
+  },
+  "u:https://arxiv.org/abs/2612.41081v1": {
+    "title": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41081v1"
+  },
+  "u:https://arxiv.org/abs/2612.41079v1": {
+    "title": "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41079v1"
+  },
+  "u:https://arxiv.org/abs/2612.41074v1": {
+    "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41074v1"
+  },
+  "u:https://arxiv.org/abs/2612.41073v1": {
+    "title": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41073v1"
+  },
+  "u:https://arxiv.org/abs/2612.41068v1": {
+    "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41068v1"
+  },
+  "u:https://arxiv.org/abs/2612.41065v1": {
+    "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41065v1"
+  },
+  "u:https://arxiv.org/abs/2612.41059v1": {
+    "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41059v1"
+  },
+  "u:https://arxiv.org/abs/2612.41057v1": {
+    "title": "Nesterov Policy Optimization",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41057v1"
+  },
+  "u:https://arxiv.org/abs/2612.41052v1": {
+    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41052v1"
+  },
+  "u:https://arxiv.org/abs/2612.41051v1": {
+    "title": "Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41051v1"
+  },
+  "u:https://arxiv.org/abs/2612.41046v1": {
+    "title": "A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41046v1"
+  },
+  "u:https://arxiv.org/abs/2612.41040v1": {
+    "title": "Manicraft: Agentic Manipulation of Articulated Objects",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41040v1"
+  },
+  "u:https://arxiv.org/abs/2612.41039v1": {
+    "title": "SDE Matching with Mixture Posteriors",
+    "first_seen": "2026-12-26",
+    "url": "https://arxiv.org/abs/2612.41039v1"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.39037": {
+    "title": "Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation",
+    "first_seen": "2026-12-26",
+    "url": "https://doi.org/10.48550/arxiv.2612.39037"
+  },
+  "u:https://doi.org/10.17605/osf.io/3jcd6": {
+    "title": "Sociodemographic Characteristics of Participants in Randomized Trials of Large Language Models",
+    "first_seen": "2026-12-26",
+    "url": "https://doi.org/10.17605/osf.io/3jcd6"
+  },
+  "u:https://doi.org/10.1093/pnasnexus/pgag452": {
+    "title": "PAN: A world model for general, actionable, and long-horizon world simulation",
+    "first_seen": "2026-12-26",
+    "url": "https://doi.org/10.1093/pnasnexus/pgag452"
+  },
+  "u:https://openalex.org/W7254367138": {
+    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "first_seen": "2026-12-26",
+    "url": "https://openalex.org/W7254367138"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.38128": {
+    "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+    "first_seen": "2026-12-26",
+    "url": "https://doi.org/10.48550/arxiv.2612.38128"
+  },
+  "u:https://doi.org/10.1109/jbhi.2026.3767096": {
+    "title": "Unsupervised Posture-Preserving Diffusion Model for Weight-Bearing CBCT-to-Synthetic CT Translation",
+    "first_seen": "2026-12-26",
+    "url": "https://doi.org/10.1109/jbhi.2026.3767096"
+  },
+  "u:https://doi.org/10.1016/j.mlwa.2026.101094": {
+    "title": "Adaptive Markov chains couples reinforcement learning and diffusion models in time series forecasting",
+    "first_seen": "2026-12-26",
+    "url": "https://doi.org/10.1016/j.mlwa.2026.101094"
+  },
+  "u:https://huggingface.co/papers/2612.41052": {
+    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41052"
+  },
+  "u:https://huggingface.co/papers/2507.14503": {
+    "title": "Knowledge Distillation as Conditional Generation",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2507.14503"
+  },
+  "u:https://huggingface.co/papers/2612.38130": {
+    "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.38130"
+  },
+  "u:https://huggingface.co/papers/2612.41450": {
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41450"
+  },
+  "u:https://huggingface.co/papers/2612.41229": {
+    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41229"
+  },
+  "u:https://huggingface.co/papers/2612.41084": {
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41084"
+  },
+  "u:https://huggingface.co/papers/2612.40749": {
+    "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.40749"
+  },
+  "u:https://huggingface.co/papers/2612.39025": {
+    "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.39025"
+  },
+  "u:https://huggingface.co/papers/2612.40954": {
+    "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.40954"
+  },
+  "u:https://huggingface.co/papers/2612.40502": {
+    "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.40502"
+  },
+  "u:https://huggingface.co/papers/2612.41432": {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41432"
+  },
+  "u:https://huggingface.co/papers/2612.41291": {
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41291"
+  },
+  "u:https://huggingface.co/papers/2612.40532": {
+    "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.40532"
+  },
+  "u:https://huggingface.co/papers/2612.41368": {
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41368"
+  },
+  "u:https://huggingface.co/papers/2612.39173": {
+    "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.39173"
+  },
+  "u:https://huggingface.co/papers/2612.41332": {
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41332"
+  },
+  "u:https://huggingface.co/papers/2612.40097": {
+    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.40097"
+  },
+  "u:https://huggingface.co/papers/2612.41441": {
+    "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41441"
+  },
+  "u:https://huggingface.co/papers/2612.41454": {
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41454"
+  },
+  "u:https://huggingface.co/papers/2612.41443": {
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41443"
+  },
+  "u:https://huggingface.co/papers/2612.41057": {
+    "title": "Nesterov Policy Optimization",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.41057"
+  },
+  "u:https://huggingface.co/papers/2612.39353": {
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "first_seen": "2026-12-26",
+    "url": "https://huggingface.co/papers/2612.39353"
+  },
+  "u:https://github.com/ccch1mneyyy/dsh-Go": {
+    "title": "ccch1mneyyy/dsh-Go",
+    "first_seen": "2026-12-26",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go"
+  },
+  "u:https://github.com/Gamer92000/echo-dot-assist": {
+    "title": "Gamer92000/echo-dot-assist",
+    "first_seen": "2026-12-26",
+    "url": "https://github.com/Gamer92000/echo-dot-assist"
+  },
+  "u:https://github.com/ccch1mneyyy/dsh-TUI": {
+    "title": "ccch1mneyyy/dsh-TUI",
+    "first_seen": "2026-12-26",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+  },
+  "u:https://github.com/0x0funky/agent-sprite-forge": {
+    "title": "0x0funky/agent-sprite-forge",
+    "first_seen": "2026-12-26",
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  "u:https://simonwillison.net/2026/Dec/25/pelican-brass-band": {
+    "title": "Pelican brass band Christmas carols",
+    "first_seen": "2026-12-26",
+    "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+  },
+  "u:https://simonwillison.net/2026/Dec/25/building-datasette-plugins": {
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "first_seen": "2026-12-26",
+    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+  },
+  "u:https://adigitalboom.com/news/gpt-ada": {
+    "title": "GPT-Ada: Who Can Use OpenAI's New Model, and How to Ask",
+    "first_seen": "2026-12-26",
+    "url": "https://adigitalboom.com/news/gpt-ada"
+  },
+  "u:https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models": {
+    "title": "OpenAI Just Announced A Program That Will Give Select Companies Access To Its Most Advanced Models",
+    "first_seen": "2026-12-26",
+    "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models"
+  },
+  "u:https://news.sulat.com/2026/12/19/anthropic-claude-rights": {
+    "title": "Anthropic staff discuss whether Claude could have rights - Sulat AI & Tech News",
+    "first_seen": "2026-12-26",
+    "url": "https://news.sulat.com/2026/12/19/anthropic-claude-rights"
+  },
+  "u:https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse": {
+    "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+    "first_seen": "2026-12-26",
+    "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse"
+  },
+  "u:https://forest.watch.impress.co.jp/docs/news/2166715.html": {
+    "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上 - 窓の杜",
+    "first_seen": "2026-12-26",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2166715.html"
+  },
+  "u:https://www.vedomosti.ru/technology/news/2026/12/22/1422757-novie-modeli-claude": {
+    "title": "Anthropic представила две новые модели Claude - Ведомости",
+    "first_seen": "2026-12-26",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/22/1422757-novie-modeli-claude"
+  },
+  "u:https://www.aljazeera.com/amp/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse": {
+    "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse | Technology News | Al Jazeera",
+    "first_seen": "2026-12-26",
+    "url": "https://www.aljazeera.com/amp/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse"
+  },
+  "u:https://robot-distribution.com/en/robots/humanoids": {
+    "title": "Humanoid robot: models, prices, uses | Robot Distribution",
+    "first_seen": "2026-12-26",
+    "url": "https://robot-distribution.com/en/robots/humanoids?brand=spirit-ai"
+  },
+  "u:https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100": {
+    "title": "X-Humanoid unveils TianYi 3.0 wheeled humanoid robot in Beijing",
+    "first_seen": "2026-12-26",
+    "url": "https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100"
+  },
+  "u:https://www.humanoidsdaily.com/news/humanoid-alpha-wheeled-222000-task-runs-new-robot-q1-2027": {
+    "title": "Humanoid Logs 222,000 Task Runs on Alpha, Teases New Wheeled Robot for Q1 2027 | Humanoids Daily",
+    "first_seen": "2026-12-26",
+    "url": "https://www.humanoidsdaily.com/news/humanoid-alpha-wheeled-222000-task-runs-new-robot-q1-2027"
+  },
+  "u:https://www.instagram.com/reel/DhJDEWouvBo": {
+    "title": "Hi Tek on Instagram: \"🤖 Wheeled Humanoid Robot Built for Factory Work X-Humanoid launched TianYi 3.0 on December 19 at its…\"",
+    "first_seen": "2026-12-26",
+    "url": "https://www.instagram.com/reel/DhJDEWouvBo"
+  },
+  "u:https://www.instagram.com/popular/vera-jensen": {
+    "title": "vera jensen",
+    "first_seen": "2026-12-26",
+    "url": "https://www.instagram.com/popular/vera-jensen"
+  },
+  "u:https://www.thedailystar.net/business/news/exclusive-nvidia-launch-cheaper-blackwell-ai-chip-china-after-us-export-curbs-sources-say-3902866": {
+    "title": "Exclusive: Nvidia to launch cheaper Blackwell AI chip for China after US export curbs, sources say | The Daily Star",
+    "first_seen": "2026-12-26",
+    "url": "https://www.thedailystar.net/business/news/exclusive-nvidia-launch-cheaper-blackwell-ai-chip-china-after-us-export-curbs-sources-say-3902866"
+  },
+  "u:https://kingy.ai/ai-launches/ai-coding-tools": {
+    "title": "AI Coding Tool Launches: New Developer Tools and Code Agents",
+    "first_seen": "2026-12-26",
+    "url": "https://kingy.ai/ai-launches/ai-coding-tools"
+  },
+  "u:https://thevergetoday.pages.dev/news/808032/github-ai-agent-hq-coding-openai-anthropic": {
+    "title": "Github ai agent hq coding openai anthropic – Breaking News & Latest Updates 2026",
+    "first_seen": "2026-12-26",
+    "url": "https://thevergetoday.pages.dev/news/808032/github-ai-agent-hq-coding-openai-anthropic"
   }
 }
