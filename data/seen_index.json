@@ -1,79 +1,4 @@
 {
-  "u:https://github.com/tensorflow/tensorflow": {
-    "title": "tensorflow/tensorflow",
-    "first_seen": "2026-09-27",
-    "url": "https://github.com/tensorflow/tensorflow"
-  },
-  "u:https://github.com/anthropics/claude-code-action": {
-    "title": "anthropics/claude-code-action",
-    "first_seen": "2026-09-27",
-    "url": "https://github.com/anthropics/claude-code-action"
-  },
-  "u:https://github.com/actions/runner-images": {
-    "title": "actions/runner-images",
-    "first_seen": "2026-09-27",
-    "url": "https://github.com/actions/runner-images"
-  },
-  "u:https://github.com/mobile-next/mobile-mcp": {
-    "title": "mobile-next/mobile-mcp",
-    "first_seen": "2026-09-27",
-    "url": "https://github.com/mobile-next/mobile-mcp"
-  },
-  "u:https://simonwillison.net/2026/Sep/26/kakapo-party": {
-    "title": "Kākāpō Party",
-    "first_seen": "2026-09-27",
-    "url": "https://simonwillison.net/2026/Sep/26/kakapo-party/"
-  },
-  "u:https://thehackernews.com/2026/09/anthropic-and-openai-models-still.html": {
-    "title": "Anthropic and OpenAI Models Still Attempt Restricted ...",
-    "first_seen": "2026-09-27",
-    "url": "https://thehackernews.com/2026/09/anthropic-and-openai-models-still.html"
-  },
-  "u:https://shattered.io/anthropic-claude-code-quality-drop-explained-2026": {
-    "title": "Anthropic Explains Claude Code's Quality Drop: 3% Hit [2026]",
-    "first_seen": "2026-09-27",
-    "url": "https://shattered.io/anthropic-claude-code-quality-drop-explained-2026"
-  },
-  "u:https://eu.36kr.com/en/p/3997025697175429": {
-    "title": "Tesla Gen 3 Robot Accidental Leak: What We Know About the Suspected Third-Generation Tesla Humanoid Robot",
-    "first_seen": "2026-09-27",
-    "url": "https://eu.36kr.com/en/p/3997025697175429"
-  },
-  "u:https://www.forbes.com/sites/johnkoetsier/2026/09/25/feather-launches-29990-humanoid-robot-small-teams-are-rewriting-the-economics-of-humanoids": {
-    "title": "Feather Launches $29,990 Humanoid Robot. Small Teams Are Rewriting The Economics Of Humanoids",
-    "first_seen": "2026-09-27",
-    "url": "https://www.forbes.com/sites/johnkoetsier/2026/09/25/feather-launches-29990-humanoid-robot-small-teams-are-rewriting-the-economics-of-humanoids"
-  },
-  "u:https://www.businesswire.com/news/home/20260922610528/en/Mitsubishi-Electric-Introduces-Chip-to-Grid-Blueprint-for-AI-Factories-Powered-by-NVIDIA": {
-    "title": "Mitsubishi Electric Introduces Chip-to-Grid Blueprint for AI Factories Powered by NVIDIA",
-    "first_seen": "2026-09-27",
-    "url": "https://www.businesswire.com/news/home/20260922610528/en/Mitsubishi-Electric-Introduces-Chip-to-Grid-Blueprint-for-AI-Factories-Powered-by-NVIDIA"
-  },
-  "u:https://shattered.io/nvidia-rtx-spark-n1x-6144-cuda-cores-2026": {
-    "title": "Nvidia RTX Spark N1X Ships With 6144 CUDA Cores [2026]",
-    "first_seen": "2026-09-27",
-    "url": "https://shattered.io/nvidia-rtx-spark-n1x-6144-cuda-cores-2026"
-  },
-  "u:https://www.linkedin.com/posts/igormihaljko_anthropic-just-moved-the-coding-agent-race-activity-7508212424328798209-2PUF": {
-    "title": "Anthropic's Opus 5.5: Cost-Effective AI Agent for Enterprise ...",
-    "first_seen": "2026-09-27",
-    "url": "https://www.linkedin.com/posts/igormihaljko_anthropic-just-moved-the-coding-agent-race-activity-7508212424328798209-2PUF"
-  },
-  "u:https://docs.warp.dev/guides/agent-workflows/how-to-run-multiple-ai-coding-agents": {
-    "title": "Run multiple AI coding agents | Warp",
-    "first_seen": "2026-09-27",
-    "url": "https://docs.warp.dev/guides/agent-workflows/how-to-run-multiple-ai-coding-agents"
-  },
-  "u:https://northflank.com/blog/best-code-execution-apis-for-ai-agents": {
-    "title": "Best code execution APIs for AI agents in 2026 | Blog",
-    "first_seen": "2026-09-27",
-    "url": "https://northflank.com/blog/best-code-execution-apis-for-ai-agents"
-  },
-  "u:https://help.salesforce.com/apex/HTViewHelpDoc": {
-    "title": "Set Up Key Account Management Faster with an AI Coding Agent | Salesforce Help",
-    "first_seen": "2026-09-27",
-    "url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=release-notes.rn_lsc_customer_engagement_key_account_management_with_ai.htm"
-  },
   "u:https://arxiv.org/abs/2609.31619v1": {
     "title": "Learning to Stop without Learning to Stop: Self-Supervised Confidence Training Improves Reasoning Efficiency",
     "first_seen": "2026-09-28",
@@ -39118,5 +39043,115 @@
     "title": "Github ai agent hq coding openai anthropic – Breaking News & Latest Updates 2026",
     "first_seen": "2026-12-26",
     "url": "https://thevergetoday.pages.dev/news/808032/github-ai-agent-hq-coding-openai-anthropic"
+  },
+  "u:https://doi.org/10.1109/tpami.2026.3767665": {
+    "title": "Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation",
+    "first_seen": "2026-12-27",
+    "url": "https://doi.org/10.1109/tpami.2026.3767665"
+  },
+  "u:https://doi.org/10.59717/j.tii.2027.100079": {
+    "title": "Self-discrimination paradox for large language models",
+    "first_seen": "2026-12-27",
+    "url": "https://doi.org/10.59717/j.tii.2027.100079"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.41084": {
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "first_seen": "2026-12-27",
+    "url": "https://doi.org/10.48550/arxiv.2612.41084"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.40471": {
+    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "first_seen": "2026-12-27",
+    "url": "https://doi.org/10.48550/arxiv.2612.40471"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.41416": {
+    "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+    "first_seen": "2026-12-27",
+    "url": "https://doi.org/10.48550/arxiv.2612.41416"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.40857": {
+    "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+    "first_seen": "2026-12-27",
+    "url": "https://doi.org/10.48550/arxiv.2612.40857"
+  },
+  "u:https://doi.org/10.48550/arxiv.2612.41138": {
+    "title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
+    "first_seen": "2026-12-27",
+    "url": "https://doi.org/10.48550/arxiv.2612.41138"
+  },
+  "u:https://github.com/thesysdev/openui": {
+    "title": "thesysdev/openui",
+    "first_seen": "2026-12-27",
+    "url": "https://github.com/thesysdev/openui"
+  },
+  "u:https://github.com/future-agi/future-agi": {
+    "title": "future-agi/future-agi",
+    "first_seen": "2026-12-27",
+    "url": "https://github.com/future-agi/future-agi"
+  },
+  "u:https://github.com/sergebulaev/linkedin-skills": {
+    "title": "sergebulaev/linkedin-skills",
+    "first_seen": "2026-12-27",
+    "url": "https://github.com/sergebulaev/linkedin-skills"
+  },
+  "u:https://github.com/RxinnotRstar/Rxinns-video-museum": {
+    "title": "RxinnotRstar/Rxinns-video-museum",
+    "first_seen": "2026-12-27",
+    "url": "https://github.com/RxinnotRstar/Rxinns-video-museum"
+  },
+  "u:https://github.com/opendatalab/MinerU": {
+    "title": "opendatalab/MinerU",
+    "first_seen": "2026-12-27",
+    "url": "https://github.com/opendatalab/MinerU"
+  },
+  "u:https://simonwillison.net/2026/Dec/26/sholto-douglas": {
+    "title": "Quoting Sholto Douglas, Anthropic",
+    "first_seen": "2026-12-27",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+  },
+  "u:https://simonwillison.net/2026/Dec/25/datasette-sparklines": {
+    "title": "datasette-sparklines 0.1",
+    "first_seen": "2026-12-27",
+    "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+  },
+  "u:https://openai.com/index/introducing-gpt-6-sol-and-luna": {
+    "title": "Introducing GPT-6 Sol and Luna | OpenAI",
+    "first_seen": "2026-12-27",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna"
+  },
+  "u:https://mashable.com/tech/anthropic-claude-opus-5-6": {
+    "title": "Anthropic launches Claude Opus 5.6 with new, stricter safeguards",
+    "first_seen": "2026-12-27",
+    "url": "https://mashable.com/tech/anthropic-claude-opus-5-6"
+  },
+  "u:https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block": {
+    "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block - SiliconANGLE",
+    "first_seen": "2026-12-27",
+    "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block"
+  },
+  "u:https://news.hada.io/topic": {
+    "title": "Anthropic, Claude Opus/Sonnet 5.6 출시 - 코딩, 분석, 시각 | GeekNews",
+    "first_seen": "2026-12-27",
+    "url": "https://news.hada.io/topic?id=39453"
+  },
+  "u:https://www.instagram.com/p/DhNJ78XDO_j": {
+    "title": "The AI Clarified on Instagram: \"Wheels, not legs. X-Humanoid launched TianYi 3.0 in Beijing on 19 December: a wheeled humanoid robot…\"",
+    "first_seen": "2026-12-27",
+    "url": "https://www.instagram.com/p/DhNJ78XDO_j"
+  },
+  "u:https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture": {
+    "title": "The Engine Behind AI Factories | NVIDIA Blackwell Architecture",
+    "first_seen": "2026-12-27",
+    "url": "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture"
+  },
+  "u:https://beth-kindig.medium.com/nvidia-gpus-vs-server-cpus-the-ai-chip-story-of-2027-4ea420aa22ba": {
+    "title": "Medium",
+    "first_seen": "2026-12-27",
+    "url": "https://beth-kindig.medium.com/nvidia-gpus-vs-server-cpus-the-ai-chip-story-of-2027-4ea420aa22ba"
+  },
+  "u:https://theaiinsider.tech/2026/12/24/cognition-brings-ai-coding-agent-devin-to-iphone-and-ipad": {
+    "title": "Cognition Brings AI Coding Agent Devin to iPhone and iPad",
+    "first_seen": "2026-12-27",
+    "url": "https://theaiinsider.tech/2026/12/24/cognition-brings-ai-coding-agent-devin-to-iphone-and-ipad"
   }
 }
